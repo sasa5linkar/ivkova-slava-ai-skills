@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Proverivac"
+  short_description: "Evidence checking for AI answers"
+  default_prompt: "Use this skill to verify claims, citations, NER/NEL links and map statements."

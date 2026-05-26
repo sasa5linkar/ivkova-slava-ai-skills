@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Mapa"
+  short_description: "Spatial reading and map outputs"
+  default_prompt: "Use this skill to map locations, literary spaces, scenes and itinerary points."

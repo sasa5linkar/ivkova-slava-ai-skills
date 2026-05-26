@@ -1,0 +1,32 @@
+[
+  {
+    "id": "SRP18950_C1",
+    "index": 1,
+    "title": "ГЛАВА ПРВА ЂУРЂЕВ-ДАН",
+    "type": "chapter"
+  },
+  {
+    "id": "SRP18950_C2",
+    "index": 2,
+    "title": "ГЛАВА ДРУГА ПАТАРИЦА",
+    "type": "chapter"
+  },
+  {
+    "id": "SRP18950_C3",
+    "index": 3,
+    "title": "ГЛАВА ТРЕЋА МАРКОВ-ДАН",
+    "type": "chapter"
+  },
+  {
+    "id": "SRP18950_C4",
+    "index": 4,
+    "title": "ГЛАВА ЧЕТВРТА ПАТАРИЦА",
+    "type": "chapter"
+  },
+  {
+    "id": "SRP18950_C5",
+    "index": 5,
+    "title": "ГЛАВА ПЕТА ПРИДА",
+    "type": "chapter"
+  }
+]

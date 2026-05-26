@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Analiticar"
+  short_description: "Literary analysis for Ivkova Slava"
+  default_prompt: "Use this skill to analyze themes, humor and characters in Ivkova slava with segment evidence."

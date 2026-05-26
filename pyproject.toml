@@ -1,0 +1,19 @@
+[project]
+name = "ivkova-slava-ai-skills"
+version = "0.1.0"
+description = "Codex skill and data pack for Stevan Sremac's Ivkova slava using ELTeC Level2 TEI annotations."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+nel = [
+  "spacy>=3.5.2,<3.6.0",
+  "sr_nel_all @ https://huggingface.co/te-sla/sr_nel_all/resolve/main/sr_nel_all-any-py3-none-any.whl",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,79 @@
+[
+  {
+    "term": "кућа",
+    "mention_count": 161,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C2",
+      "SRP18950_C3",
+      "SRP18950_C4",
+      "SRP18950_C5"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "авлија",
+    "mention_count": 36,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C2",
+      "SRP18950_C3"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "сокак",
+    "mention_count": 15,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C3"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "дућан",
+    "mention_count": 13,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C3"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "кафана",
+    "mention_count": 10,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C3",
+      "SRP18950_C5"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "црква",
+    "mention_count": 8,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C3",
+      "SRP18950_C5"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "доксат",
+    "mention_count": 4,
+    "chapters": [
+      "SRP18950_C1",
+      "SRP18950_C2"
+    ],
+    "category": "literary_space_without_coordinates"
+  },
+  {
+    "term": "хамам",
+    "mention_count": 1,
+    "chapters": [
+      "SRP18950_C1"
+    ],
+    "category": "literary_space_without_coordinates"
+  }
+]

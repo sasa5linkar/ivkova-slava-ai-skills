@@ -1,0 +1,7363 @@
+{
+  "entities": {
+    "demo-алексиначки": {
+      "canonical_label": "алексиначки",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01519"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "алексиначку"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-арапин": {
+      "canonical_label": "Арапин",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01179"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Арапин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-арнавут": {
+      "canonical_label": "Арнавут",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00650"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Арнавут"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-афрички": {
+      "canonical_label": "афрички",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02061"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "афричке"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-битољски": {
+      "canonical_label": "битољски",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01158"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "битољско"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-бугарин": {
+      "canonical_label": "Бугарин",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01072"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Бугари"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-бугарски": {
+      "canonical_label": "бугарски",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01732"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "бугарске"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-грк": {
+      "canonical_label": "Грк",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01070"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Грци"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-зејбек": {
+      "canonical_label": "Зејбек",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01047",
+        "m_01181"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Зејбеци"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-кинески": {
+      "canonical_label": "кинески",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02064"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "кинеске"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-кутинац": {
+      "canonical_label": "Кутинац",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01971"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Кутинци"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-кутински": {
+      "canonical_label": "кутински",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01972",
+        "m_01995"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "кутинске",
+        "кутински"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-књажевачки": {
+      "canonical_label": "књажевачки",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01337",
+        "m_01520"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "књажевачку"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-масуричанин": {
+      "canonical_label": "Масуричанин",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00096"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Масуричанин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-масурички": {
+      "canonical_label": "масурички",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00088",
+        "m_01820"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "масуричка",
+        "масурички"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-нишки": {
+      "canonical_label": "нишки",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01819",
+        "m_01872"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "нишка",
+        "нишки"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-нишлија": {
+      "canonical_label": "Нишлија",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02000"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Нишлија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-пољски": {
+      "canonical_label": "пољски",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00010"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "пољских"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-приштевски": {
+      "canonical_label": "приштевски",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01918"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "приштевске"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-прокупачко": {
+      "canonical_label": "Прокупачко",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00330",
+        "m_00616"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Прокупачко"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-сиски": {
+      "canonical_label": "сиски",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00379"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "сиску"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-скитати": {
+      "canonical_label": "скитати",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01614"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Скита"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-српски": {
+      "canonical_label": "српски",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00080",
+        "m_00794",
+        "m_00946",
+        "m_01340"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "српски",
+        "српских",
+        "српско"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-тетовски": {
+      "canonical_label": "тетовски",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00765"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "тетовска"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-турски": {
+      "canonical_label": "турски",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00081",
+        "m_01272",
+        "m_01406",
+        "m_01762"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Турско",
+        "турски",
+        "турских"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-турчин": {
+      "canonical_label": "Турчин",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00409",
+        "m_00633",
+        "m_00654",
+        "m_01046",
+        "m_01389",
+        "m_01401",
+        "m_01902"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Турци",
+        "Турчин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-ужички": {
+      "canonical_label": "ужички",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00416"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "ужичком"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-хилендарски": {
+      "canonical_label": "хилендарски",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00798"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "хилендарски"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-циганин": {
+      "canonical_label": "Циганин",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 66,
+      "mention_ids": [
+        "m_00007",
+        "m_00062",
+        "m_00079",
+        "m_00092",
+        "m_00093",
+        "m_00097",
+        "m_00098",
+        "m_00100",
+        "m_00101",
+        "m_00102",
+        "m_00103",
+        "m_00125",
+        "m_00134",
+        "m_00140",
+        "m_00145",
+        "m_00147",
+        "m_00150",
+        "m_00151",
+        "m_00191",
+        "m_00367",
+        "m_00578",
+        "m_00582",
+        "m_00937",
+        "m_00938",
+        "m_00939",
+        "m_00940",
+        "m_00970",
+        "m_00996",
+        "m_01079",
+        "m_01163",
+        "m_01215",
+        "m_01335",
+        "m_01518",
+        "m_01523",
+        "m_01525",
+        "m_01537",
+        "m_01558",
+        "m_01568",
+        "m_01570",
+        "m_01579",
+        "m_01580",
+        "m_01582",
+        "m_01583",
+        "m_01599",
+        "m_01601",
+        "m_01602",
+        "m_01635",
+        "m_01706",
+        "m_01710",
+        "m_01713",
+        "m_01758",
+        "m_01761",
+        "m_01769",
+        "m_01821",
+        "m_01884",
+        "m_01885",
+        "m_01892",
+        "m_01894",
+        "m_01907",
+        "m_01908",
+        "m_01909",
+        "m_01911",
+        "m_01912",
+        "m_01914",
+        "m_01922",
+        "m_01967"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Цигана",
+        "Цигане",
+        "Цигани",
+        "Циганима",
+        "Циганин",
+        "Циганина"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-циганка": {
+      "canonical_label": "Циганка",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01584",
+        "m_02019"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Циганке",
+        "Циганку"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-циганчић": {
+      "canonical_label": "Циганчић",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00009",
+        "m_00141",
+        "m_00579",
+        "m_00581"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Циганчића",
+        "Циганчиће",
+        "Циганчићи"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-цинцарин": {
+      "canonical_label": "Цинцарин",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_01071",
+        "m_01297",
+        "m_01298",
+        "m_01774"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Цинцари",
+        "Цинцарина"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-черкез": {
+      "canonical_label": "Черкез",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00343"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Черкези"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-шокац": {
+      "canonical_label": "Шокац",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01998"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Шокцу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-јањински": {
+      "canonical_label": "јањински",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01919"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "јањински"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-ћипровачки": {
+      "canonical_label": "ћипровачки",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00929",
+        "m_00986"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "ћипровачки",
+        "ћипровачког"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-ћурлински": {
+      "canonical_label": "ћурлински",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_01391",
+        "m_01412",
+        "m_01413",
+        "m_01433"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "ћурлинско",
+        "ћурлинскога"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "demo-ћурлинско": {
+      "canonical_label": "Ћурлинско",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01414"
+      ],
+      "type": "DEMO",
+      "variants": [
+        "Ћурлинско"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-марков-дан": {
+      "canonical_label": "Марков-дан",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_01478",
+        "m_01480",
+        "m_01486",
+        "m_01496",
+        "m_02008"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Марков-дан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-павлов-дан": {
+      "canonical_label": "Павлов-дан",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00301",
+        "m_01800",
+        "m_02014"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Павлов-дан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-ђурђев": {
+      "canonical_label": "Ђурђев",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00001"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Ђурђев-дан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-ђурђев-дан": {
+      "canonical_label": "Ђурђев-дан",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 8,
+      "mention_ids": [
+        "m_00043",
+        "m_00061",
+        "m_00315",
+        "m_00498",
+        "m_00835",
+        "m_01488",
+        "m_01489",
+        "m_01495"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Ђурђев-дан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-ђурђев-дана": {
+      "canonical_label": "Ђурђев-дана",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00023",
+        "m_00206"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Ђурђев-дана"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-ђурђев-данак": {
+      "canonical_label": "Ђурђев-данак",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00002"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Ђурђев-данак"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-ђурђев-данова": {
+      "canonical_label": "Ђурђев-данова",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00319"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Ђурђев-данова"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "event-ђурђев-дану": {
+      "canonical_label": "Ђурђев-дану",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00011",
+        "m_01487"
+      ],
+      "type": "EVENT",
+      "variants": [
+        "Ђурђев-дану"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-аман": {
+      "canonical_label": "Аман",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00121",
+        "m_00124",
+        "m_00126",
+        "m_00129",
+        "m_00130",
+        "m_01294",
+        "m_01311"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Аман"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-бања": {
+      "canonical_label": "Бања",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00595",
+        "m_00763",
+        "m_00767",
+        "m_01453",
+        "m_01882"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Бању"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-београд": {
+      "canonical_label": "Београд",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_01277",
+        "m_01444",
+        "m_01657",
+        "m_02042"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Београд",
+        "Београда"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-габровац": {
+      "canonical_label": "Габровац",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01238"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Габровац"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-дунав": {
+      "canonical_label": "Дунав",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_02004",
+        "m_02005"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Дунав"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-исток": {
+      "canonical_label": "Исток",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01588"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Истока"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-карадаг": {
+      "canonical_label": "Карадаг",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00634"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Карадаг"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-качаник": {
+      "canonical_label": "Качаник",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01191"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Качаник"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-косово": {
+      "canonical_label": "Косово",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01180",
+        "m_01367"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Косово"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-кула": {
+      "canonical_label": "Кула",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00636",
+        "m_01054",
+        "m_01890"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Кулу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-кутина": {
+      "canonical_label": "Кутина",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 9,
+      "mention_ids": [
+        "m_01893",
+        "m_01963",
+        "m_01969",
+        "m_01970",
+        "m_01973",
+        "m_01988",
+        "m_01991",
+        "m_01993",
+        "m_01994"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Кутини",
+        "Кутину"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-лондон": {
+      "canonical_label": "Лондон",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00040"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Лондону"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-морава": {
+      "canonical_label": "Морава",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C4"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00792",
+        "m_02002",
+        "m_02003"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Морава",
+        "Мораву"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-ниш": {
+      "canonical_label": "Ниш",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00652",
+        "m_01521",
+        "m_01999"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Ниш",
+        "Ниша"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-нишава": {
+      "canonical_label": "Нишава",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01873",
+        "m_02001"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Нишава"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-поћута": {
+      "canonical_label": "Поћута",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00688"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Поћута"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-ражањ": {
+      "canonical_label": "Ражањ",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01997"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Ражањ"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-салте": {
+      "canonical_label": "салте",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01011"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Салте"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-свет-никола": {
+      "canonical_label": "свет Никола",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00362"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Светог Николу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-света-никола": {
+      "canonical_label": "Света Никола",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00231"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Светом Николи"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-скина": {
+      "canonical_label": "Скина",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01740"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Скини"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-србија": {
+      "canonical_label": "Србија",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00381",
+        "m_00655",
+        "m_00744",
+        "m_00793",
+        "m_01018",
+        "m_01280",
+        "m_01522"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Србија",
+        "Србије",
+        "Србију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-стамбол": {
+      "canonical_label": "Стамбол",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 6,
+      "mention_ids": [
+        "m_00630",
+        "m_00632",
+        "m_00646",
+        "m_00653",
+        "m_01250",
+        "m_01658"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Стамбол"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-сува-планина": {
+      "canonical_label": "Сува планина",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00155",
+        "m_00617"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Суву Планину"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-ти": {
+      "canonical_label": "ти",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00790"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Теби"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-шумадија": {
+      "canonical_label": "Шумадија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00620"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Шумадију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-јерусалим": {
+      "canonical_label": "Јерусалим",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00490"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Јерусалима"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-љубиш": {
+      "canonical_label": "Љубиш",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02056"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Љубиш"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "loc-ћурлина": {
+      "canonical_label": "Ћурлина",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01417"
+      ],
+      "type": "LOC",
+      "variants": [
+        "Ћурлине"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-веће": {
+      "canonical_label": "Веће",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00994",
+        "m_01375"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Веће"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-данас": {
+      "canonical_label": "данас",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00287",
+        "m_01481",
+        "m_01483",
+        "m_01604"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Данас"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-диван": {
+      "canonical_label": "диван",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00700"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Диван"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-женске-подружине": {
+      "canonical_label": "Женске Подружине",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00270"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Женске Подружине"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-месница": {
+      "canonical_label": "месница",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00415"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Месница"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-саборни-црква": {
+      "canonical_label": "саборни црква",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_02015",
+        "m_02029"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Саборној Цркви",
+        "Саборну Цркву"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-седити-бар": {
+      "canonical_label": "седити бар",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01949"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Седи бар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-стар-црква": {
+      "canonical_label": "стар црква",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00059"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Старој Цркви"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-трговачком-суд": {
+      "canonical_label": "Трговачком суд",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00576"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Трговачком Суду"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-управа": {
+      "canonical_label": "управа",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01012"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Управу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "org-фирма": {
+      "canonical_label": "фирма",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00575",
+        "m_01198"
+      ],
+      "type": "ORG",
+      "variants": [
+        "Фирме",
+        "Фирму"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-аксентије": {
+      "canonical_label": "Аксентије",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00534",
+        "m_00539"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Аксентије",
+        "Аксентијем"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-аксентије-прибак": {
+      "canonical_label": "Аксентије Прибак",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00514"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Аксентија Прибака"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-али-маријола": {
+      "canonical_label": "али Маријола",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02044"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Али Маријола"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-алимпије-столпник": {
+      "canonical_label": "Алимпије столпник",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00297"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Алимпије Столпник"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-алис": {
+      "canonical_label": "Алис",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01897"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Алис"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-амет": {
+      "canonical_label": "Амет",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01560"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Амета"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ана": {
+      "canonical_label": "Ана",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02046"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ана"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ајша": {
+      "canonical_label": "Ајша",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01590"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ајше"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-бари": {
+      "canonical_label": "Бари",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01976",
+        "m_01977"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Бари"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-бат": {
+      "canonical_label": "Бат",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00796"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Бата"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-баја": {
+      "canonical_label": "Баја",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01733",
+        "m_01734"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Баја"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-бисенија": {
+      "canonical_label": "Бисенија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00244",
+        "m_00411"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Бисенији",
+        "Бисенијом"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-божа": {
+      "canonical_label": "Божа",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 15,
+      "mention_ids": [
+        "m_00135",
+        "m_00136",
+        "m_00320",
+        "m_00447",
+        "m_00492",
+        "m_00493",
+        "m_00667",
+        "m_00950",
+        "m_01041",
+        "m_01217",
+        "m_01229",
+        "m_01421",
+        "m_01623",
+        "m_01813",
+        "m_02031"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Боже"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-велика": {
+      "canonical_label": "Велика",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01219"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Велики"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-влајко": {
+      "canonical_label": "Влајко",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_01980",
+        "m_01982",
+        "m_01990"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Влајко",
+        "Влајком"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-г-кузман": {
+      "canonical_label": "г Кузман",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00232",
+        "m_00540"
+      ],
+      "type": "PERS",
+      "variants": [
+        "г. Кузман",
+        "г. Кузмана"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-г-марка": {
+      "canonical_label": "г Марка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00458"
+      ],
+      "type": "PERS",
+      "variants": [
+        "г. Марко"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-герик": {
+      "canonical_label": "Герик",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02080"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Герик"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-горица": {
+      "canonical_label": "Горица",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00778",
+        "m_00827",
+        "m_01237"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Горицу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-дамјан": {
+      "canonical_label": "Дамјан",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00255"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Дамјан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ден": {
+      "canonical_label": "Ден",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00749",
+        "m_01901"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Дена"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-джилберт": {
+      "canonical_label": "Джилберт",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02054"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Джилберт"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-дивна": {
+      "canonical_label": "Дивна",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01533"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Дивном"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-добрила": {
+      "canonical_label": "Добрила",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02078"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Добрилу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ел": {
+      "canonical_label": "Ел",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00637"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ел"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ела": {
+      "canonical_label": "Ела",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01081"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ели"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-живка": {
+      "canonical_label": "Живка",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01775",
+        "m_01804"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Живка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-зато-калча": {
+      "canonical_label": "зато Калча",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01876"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Зато Калча"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-зона": {
+      "canonical_label": "Зона",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00799"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Зона"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ибиш": {
+      "canonical_label": "Ибиш",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00649",
+        "m_00663",
+        "m_00714",
+        "m_00716",
+        "m_00722"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ибиш"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ибраим": {
+      "canonical_label": "Ибраим",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00476"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ибраима"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ивка-мијалковић": {
+      "canonical_label": "Ивка Мијалковић",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00201",
+        "m_01093"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ивко Мијалковић"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ивко": {
+      "canonical_label": "Ивко",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 258,
+      "mention_ids": [
+        "m_00012",
+        "m_00014",
+        "m_00015",
+        "m_00017",
+        "m_00019",
+        "m_00021",
+        "m_00022",
+        "m_00024",
+        "m_00026",
+        "m_00027",
+        "m_00028",
+        "m_00029",
+        "m_00030",
+        "m_00032",
+        "m_00033",
+        "m_00034",
+        "m_00036",
+        "m_00037",
+        "m_00038",
+        "m_00039",
+        "m_00044",
+        "m_00047",
+        "m_00050",
+        "m_00053",
+        "m_00054",
+        "m_00068",
+        "m_00070",
+        "m_00082",
+        "m_00085",
+        "m_00087",
+        "m_00091",
+        "m_00095",
+        "m_00105",
+        "m_00107",
+        "m_00108",
+        "m_00110",
+        "m_00111",
+        "m_00113",
+        "m_00116",
+        "m_00118",
+        "m_00120",
+        "m_00123",
+        "m_00128",
+        "m_00132",
+        "m_00137",
+        "m_00139",
+        "m_00143",
+        "m_00144",
+        "m_00149",
+        "m_00172",
+        "m_00181",
+        "m_00194",
+        "m_00196",
+        "m_00197",
+        "m_00198",
+        "m_00203",
+        "m_00208",
+        "m_00261",
+        "m_00310",
+        "m_00313",
+        "m_00326",
+        "m_00327",
+        "m_00329",
+        "m_00331",
+        "m_00333",
+        "m_00337",
+        "m_00375",
+        "m_00378",
+        "m_00392",
+        "m_00403",
+        "m_00406",
+        "m_00428",
+        "m_00429",
+        "m_00438",
+        "m_00547",
+        "m_00551",
+        "m_00586",
+        "m_00601",
+        "m_00726",
+        "m_00729",
+        "m_00738",
+        "m_00777",
+        "m_00787",
+        "m_00802",
+        "m_00803",
+        "m_00833",
+        "m_00834",
+        "m_00839",
+        "m_00841",
+        "m_00846",
+        "m_00847",
+        "m_00848",
+        "m_00850",
+        "m_00855",
+        "m_00856",
+        "m_00862",
+        "m_00866",
+        "m_00867",
+        "m_00878",
+        "m_00880",
+        "m_00881",
+        "m_00882",
+        "m_00892",
+        "m_00894",
+        "m_00895",
+        "m_00899",
+        "m_00902",
+        "m_00904",
+        "m_00906",
+        "m_00910",
+        "m_00918",
+        "m_00920",
+        "m_00932",
+        "m_00934",
+        "m_00935",
+        "m_00952",
+        "m_00954",
+        "m_00958",
+        "m_00974",
+        "m_00975",
+        "m_00979",
+        "m_00980",
+        "m_00983",
+        "m_00985",
+        "m_00987",
+        "m_01000",
+        "m_01001",
+        "m_01002",
+        "m_01004",
+        "m_01006",
+        "m_01007",
+        "m_01010",
+        "m_01015",
+        "m_01017",
+        "m_01020",
+        "m_01023",
+        "m_01024",
+        "m_01027",
+        "m_01028",
+        "m_01031",
+        "m_01034",
+        "m_01036",
+        "m_01040",
+        "m_01042",
+        "m_01043",
+        "m_01049",
+        "m_01050",
+        "m_01052",
+        "m_01056",
+        "m_01057",
+        "m_01059",
+        "m_01061",
+        "m_01065",
+        "m_01066",
+        "m_01077",
+        "m_01082",
+        "m_01086",
+        "m_01089",
+        "m_01091",
+        "m_01092",
+        "m_01095",
+        "m_01097",
+        "m_01098",
+        "m_01099",
+        "m_01100",
+        "m_01102",
+        "m_01103",
+        "m_01104",
+        "m_01105",
+        "m_01109",
+        "m_01113",
+        "m_01116",
+        "m_01119",
+        "m_01121",
+        "m_01125",
+        "m_01128",
+        "m_01129",
+        "m_01131",
+        "m_01133",
+        "m_01135",
+        "m_01138",
+        "m_01156",
+        "m_01165",
+        "m_01193",
+        "m_01199",
+        "m_01249",
+        "m_01251",
+        "m_01252",
+        "m_01253",
+        "m_01266",
+        "m_01270",
+        "m_01274",
+        "m_01283",
+        "m_01285",
+        "m_01296",
+        "m_01306",
+        "m_01313",
+        "m_01315",
+        "m_01326",
+        "m_01332",
+        "m_01352",
+        "m_01423",
+        "m_01449",
+        "m_01458",
+        "m_01501",
+        "m_01559",
+        "m_01565",
+        "m_01569",
+        "m_01573",
+        "m_01575",
+        "m_01578",
+        "m_01581",
+        "m_01591",
+        "m_01592",
+        "m_01593",
+        "m_01595",
+        "m_01596",
+        "m_01600",
+        "m_01606",
+        "m_01607",
+        "m_01609",
+        "m_01612",
+        "m_01615",
+        "m_01622",
+        "m_01625",
+        "m_01640",
+        "m_01642",
+        "m_01667",
+        "m_01670",
+        "m_01675",
+        "m_01688",
+        "m_01690",
+        "m_01695",
+        "m_01696",
+        "m_01705",
+        "m_01707",
+        "m_01716",
+        "m_01727",
+        "m_01750",
+        "m_01765",
+        "m_01766",
+        "m_01767",
+        "m_01771",
+        "m_01802",
+        "m_01805",
+        "m_01809",
+        "m_01812",
+        "m_01816",
+        "m_01817",
+        "m_01818",
+        "m_01823",
+        "m_01826",
+        "m_01870",
+        "m_01877",
+        "m_01978",
+        "m_01987",
+        "m_02040",
+        "m_02041"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ивка",
+        "Ивко",
+        "Ивком",
+        "Ивку"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ивков": {
+      "canonical_label": "Ивков",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00146"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ивкове"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-калац": {
+      "canonical_label": "Калац",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00549",
+        "m_00577",
+        "m_00585",
+        "m_01857"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Калче"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-калча": {
+      "canonical_label": "Калча",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 256,
+      "mention_ids": [
+        "m_00521",
+        "m_00522",
+        "m_00523",
+        "m_00524",
+        "m_00557",
+        "m_00560",
+        "m_00565",
+        "m_00574",
+        "m_00602",
+        "m_00603",
+        "m_00605",
+        "m_00606",
+        "m_00609",
+        "m_00612",
+        "m_00619",
+        "m_00625",
+        "m_00639",
+        "m_00647",
+        "m_00656",
+        "m_00659",
+        "m_00660",
+        "m_00669",
+        "m_00671",
+        "m_00673",
+        "m_00674",
+        "m_00677",
+        "m_00678",
+        "m_00679",
+        "m_00681",
+        "m_00696",
+        "m_00701",
+        "m_00706",
+        "m_00712",
+        "m_00718",
+        "m_00719",
+        "m_00720",
+        "m_00735",
+        "m_00737",
+        "m_00740",
+        "m_00742",
+        "m_00745",
+        "m_00747",
+        "m_00751",
+        "m_00770",
+        "m_00774",
+        "m_00776",
+        "m_00784",
+        "m_00786",
+        "m_00788",
+        "m_00791",
+        "m_00800",
+        "m_00801",
+        "m_00804",
+        "m_00806",
+        "m_00812",
+        "m_00819",
+        "m_00820",
+        "m_00824",
+        "m_00826",
+        "m_00830",
+        "m_00831",
+        "m_00832",
+        "m_00844",
+        "m_00849",
+        "m_00854",
+        "m_00869",
+        "m_00870",
+        "m_00872",
+        "m_00873",
+        "m_00876",
+        "m_00877",
+        "m_00879",
+        "m_00883",
+        "m_00884",
+        "m_00885",
+        "m_00886",
+        "m_00887",
+        "m_00889",
+        "m_00891",
+        "m_00893",
+        "m_00914",
+        "m_00916",
+        "m_00919",
+        "m_00928",
+        "m_00931",
+        "m_00933",
+        "m_00936",
+        "m_00941",
+        "m_00949",
+        "m_00957",
+        "m_00959",
+        "m_00960",
+        "m_00969",
+        "m_00971",
+        "m_00972",
+        "m_00976",
+        "m_00977",
+        "m_00978",
+        "m_00981",
+        "m_00984",
+        "m_00988",
+        "m_00990",
+        "m_00995",
+        "m_01019",
+        "m_01022",
+        "m_01029",
+        "m_01032",
+        "m_01038",
+        "m_01039",
+        "m_01053",
+        "m_01055",
+        "m_01058",
+        "m_01060",
+        "m_01062",
+        "m_01064",
+        "m_01067",
+        "m_01068",
+        "m_01073",
+        "m_01074",
+        "m_01075",
+        "m_01078",
+        "m_01084",
+        "m_01085",
+        "m_01087",
+        "m_01088",
+        "m_01090",
+        "m_01178",
+        "m_01189",
+        "m_01197",
+        "m_01216",
+        "m_01221",
+        "m_01225",
+        "m_01228",
+        "m_01231",
+        "m_01232",
+        "m_01233",
+        "m_01256",
+        "m_01260",
+        "m_01262",
+        "m_01336",
+        "m_01341",
+        "m_01347",
+        "m_01359",
+        "m_01362",
+        "m_01368",
+        "m_01369",
+        "m_01373",
+        "m_01377",
+        "m_01384",
+        "m_01390",
+        "m_01393",
+        "m_01398",
+        "m_01400",
+        "m_01402",
+        "m_01407",
+        "m_01408",
+        "m_01409",
+        "m_01410",
+        "m_01416",
+        "m_01425",
+        "m_01427",
+        "m_01430",
+        "m_01435",
+        "m_01436",
+        "m_01452",
+        "m_01454",
+        "m_01457",
+        "m_01466",
+        "m_01469",
+        "m_01471",
+        "m_01494",
+        "m_01500",
+        "m_01506",
+        "m_01511",
+        "m_01529",
+        "m_01530",
+        "m_01531",
+        "m_01535",
+        "m_01538",
+        "m_01545",
+        "m_01549",
+        "m_01551",
+        "m_01561",
+        "m_01562",
+        "m_01564",
+        "m_01598",
+        "m_01603",
+        "m_01608",
+        "m_01613",
+        "m_01621",
+        "m_01643",
+        "m_01648",
+        "m_01652",
+        "m_01661",
+        "m_01664",
+        "m_01677",
+        "m_01680",
+        "m_01682",
+        "m_01686",
+        "m_01689",
+        "m_01709",
+        "m_01711",
+        "m_01731",
+        "m_01735",
+        "m_01744",
+        "m_01752",
+        "m_01753",
+        "m_01760",
+        "m_01785",
+        "m_01829",
+        "m_01831",
+        "m_01834",
+        "m_01835",
+        "m_01838",
+        "m_01839",
+        "m_01841",
+        "m_01842",
+        "m_01844",
+        "m_01846",
+        "m_01849",
+        "m_01854",
+        "m_01859",
+        "m_01863",
+        "m_01871",
+        "m_01878",
+        "m_01886",
+        "m_01887",
+        "m_01889",
+        "m_01895",
+        "m_01896",
+        "m_01905",
+        "m_01906",
+        "m_01910",
+        "m_01915",
+        "m_01921",
+        "m_01923",
+        "m_01924",
+        "m_01925",
+        "m_01930",
+        "m_01936",
+        "m_01937",
+        "m_01939",
+        "m_01941",
+        "m_01945",
+        "m_01952",
+        "m_01953",
+        "m_01954",
+        "m_01957",
+        "m_01959",
+        "m_01960",
+        "m_01961",
+        "m_01965",
+        "m_01992",
+        "m_02017",
+        "m_02020",
+        "m_02037"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Калча",
+        "Калчи",
+        "Калчо",
+        "Калчом",
+        "Калчу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-калча-светислава": {
+      "canonical_label": "Калча Светислава",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01464"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Калча Светислава"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-кокан": {
+      "canonical_label": "Кокан",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01289",
+        "m_01450"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Кокана"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-краљ": {
+      "canonical_label": "Краљ",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00682"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Краљ"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-кристијан": {
+      "canonical_label": "Кристијан",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00179",
+        "m_00182",
+        "m_00184",
+        "m_00185"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Кристијан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-кристијана": {
+      "canonical_label": "Кристијана",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00173",
+        "m_00175",
+        "m_00176",
+        "m_00177",
+        "m_00178",
+        "m_00183",
+        "m_00186"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Кристијани"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-кузман": {
+      "canonical_label": "Кузман",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00254",
+        "m_00344"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Кузман"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-курјак": {
+      "canonical_label": "Курјак",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 46,
+      "mention_ids": [
+        "m_00773",
+        "m_00782",
+        "m_00783",
+        "m_00789",
+        "m_00836",
+        "m_00837",
+        "m_00840",
+        "m_00896",
+        "m_00927",
+        "m_00948",
+        "m_00956",
+        "m_00962",
+        "m_00973",
+        "m_00982",
+        "m_01355",
+        "m_01383",
+        "m_01420",
+        "m_01463",
+        "m_01472",
+        "m_01482",
+        "m_01502",
+        "m_01503",
+        "m_01515",
+        "m_01597",
+        "m_01722",
+        "m_01723",
+        "m_01730",
+        "m_01778",
+        "m_01783",
+        "m_01791",
+        "m_01793",
+        "m_01830",
+        "m_01851",
+        "m_01853",
+        "m_01864",
+        "m_01880",
+        "m_01899",
+        "m_01900",
+        "m_01926",
+        "m_01929",
+        "m_01942",
+        "m_01944",
+        "m_01946",
+        "m_01951",
+        "m_02032",
+        "m_02035"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Курјак"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-курјак-смук": {
+      "canonical_label": "Курјак Смук",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00808"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Курјак Смука"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-курјаков": {
+      "canonical_label": "Курјаков",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01510",
+        "m_01824"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Курјакова",
+        "Курјакове"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-максим-црнојевић": {
+      "canonical_label": "Максим Црнојевић",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02082"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Максима Црнојевића"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-марија": {
+      "canonical_label": "Марија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00591"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Марије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-маријола": {
+      "canonical_label": "Маријола",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 41,
+      "mention_ids": [
+        "m_00071",
+        "m_00075",
+        "m_00076",
+        "m_00170",
+        "m_00209",
+        "m_00245",
+        "m_00274",
+        "m_00318",
+        "m_00335",
+        "m_00336",
+        "m_00382",
+        "m_00383",
+        "m_00388",
+        "m_00430",
+        "m_00437",
+        "m_00497",
+        "m_00734",
+        "m_00772",
+        "m_00775",
+        "m_00843",
+        "m_00911",
+        "m_00915",
+        "m_00917",
+        "m_00953",
+        "m_00964",
+        "m_00965",
+        "m_00966",
+        "m_01212",
+        "m_01532",
+        "m_01629",
+        "m_01703",
+        "m_01757",
+        "m_01797",
+        "m_01798",
+        "m_02010",
+        "m_02057",
+        "m_02059",
+        "m_02060",
+        "m_02067",
+        "m_02070",
+        "m_02077"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Маријола",
+        "Маријоле",
+        "Маријоли",
+        "Маријолом",
+        "Маријолу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-марка": {
+      "canonical_label": "Марка",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 6,
+      "mention_ids": [
+        "m_00453",
+        "m_00459",
+        "m_00461",
+        "m_00465",
+        "m_00475",
+        "m_01498"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Марка",
+        "Марко"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-марков": {
+      "canonical_label": "Марков",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00055"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Маркова"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мемет": {
+      "canonical_label": "Мемет",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00713"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мемета"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мен": {
+      "canonical_label": "Мен",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00961",
+        "m_01101"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мен"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мил": {
+      "canonical_label": "Мил",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00588",
+        "m_00592",
+        "m_00624",
+        "m_00626",
+        "m_00631",
+        "m_00635",
+        "m_00638"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мила",
+        "Миле"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мил-сојтарија": {
+      "canonical_label": "Мил сојтарија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00629"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Миле Сојтарија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милан": {
+      "canonical_label": "Милан",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00356"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милан-ружић": {
+      "canonical_label": "Милан Ружић",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00237"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милан Ружић"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-миленка": {
+      "canonical_label": "Миленка",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02079"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Миленка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милорад-виловић": {
+      "canonical_label": "Милорад Виловић",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02083"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милорада Виловића"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милосав": {
+      "canonical_label": "Милосав",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00227"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милосав"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милосава": {
+      "canonical_label": "Милосава",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_02021",
+        "m_02025"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милосава",
+        "Милосаву"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милослав": {
+      "canonical_label": "Милослав",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01222"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милослав"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-милољуб": {
+      "canonical_label": "Милољуб",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00240"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Милољубом"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мирка": {
+      "canonical_label": "Мирка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00372",
+        "m_00385",
+        "m_00408"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мирка",
+        "Мирку"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мирко": {
+      "canonical_label": "Мирко",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 33,
+      "mention_ids": [
+        "m_00242",
+        "m_00283",
+        "m_00285",
+        "m_00292",
+        "m_00322",
+        "m_00341",
+        "m_00387",
+        "m_00390",
+        "m_00394",
+        "m_00397",
+        "m_00405",
+        "m_00420",
+        "m_00424",
+        "m_00440",
+        "m_00443",
+        "m_00446",
+        "m_00449",
+        "m_00450",
+        "m_00452",
+        "m_00457",
+        "m_00467",
+        "m_00468",
+        "m_00472",
+        "m_00474",
+        "m_00478",
+        "m_00480",
+        "m_00501",
+        "m_00512",
+        "m_00518",
+        "m_00530",
+        "m_00542",
+        "m_00608",
+        "m_00711"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мирко"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мита": {
+      "canonical_label": "Мита",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 8,
+      "mention_ids": [
+        "m_00519",
+        "m_00583",
+        "m_00818",
+        "m_00874",
+        "m_00942",
+        "m_01473",
+        "m_01554",
+        "m_01811"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мита",
+        "Мито",
+        "Миту"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мита-курјак": {
+      "canonical_label": "Мита Курјак",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00580",
+        "m_02011"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мита Курјак"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мита-јовановић": {
+      "canonical_label": "Мита Јовановић",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01150"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мита Јовановић"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-митанча": {
+      "canonical_label": "Митанча",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00727",
+        "m_01211",
+        "m_01499",
+        "m_01507"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Митанче",
+        "Митанчо",
+        "Митанчу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-митко": {
+      "canonical_label": "Митко",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00822",
+        "m_00829"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Митко"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мич": {
+      "canonical_label": "Мич",
+      "chapters": [
+        "SRP18950_C2"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00944"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мича"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мор": {
+      "canonical_label": "Мор",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00355"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мор"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мориц-розенцвајг": {
+      "canonical_label": "Мориц Розенцвајг",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00238"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Мориц Розенцвајг"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-мус": {
+      "canonical_label": "Мус",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01190",
+        "m_01626"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Муса"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-настас": {
+      "canonical_label": "Настас",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00488"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Настас"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-наталија": {
+      "canonical_label": "Наталија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00239",
+        "m_00325",
+        "m_00434"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Наталија",
+        "Наталијом"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-никица": {
+      "canonical_label": "Никица",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_02065",
+        "m_02066"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Никица"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-никола": {
+      "canonical_label": "Никола",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00366",
+        "m_00373",
+        "m_00376",
+        "m_00377"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Никола",
+        "Николу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-николић-калча": {
+      "canonical_label": "Николић Калча",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00525",
+        "m_01152"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Николић Калча"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-огњен-мари": {
+      "canonical_label": "Огњен Мари",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00410"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Огњену Марију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-од-таса": {
+      "canonical_label": "од Таса",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01933"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Од Тасу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-пантелеј": {
+      "canonical_label": "Пантелеј",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00056",
+        "m_00057",
+        "m_01497",
+        "m_01548",
+        "m_02028"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Пантелеј",
+        "Пантелеја",
+        "Пантелеју"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-параскева": {
+      "canonical_label": "Параскева",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00306"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Параскева"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-пера": {
+      "canonical_label": "Пера",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00211",
+        "m_00247",
+        "m_00257",
+        "m_00267",
+        "m_00281",
+        "m_00296",
+        "m_00299"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Пера"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-петрово": {
+      "canonical_label": "Петрово",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02013"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Петрову"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ружа": {
+      "canonical_label": "Ружа",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01563"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ружо"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-света": {
+      "canonical_label": "Света",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00852",
+        "m_00853",
+        "m_00907",
+        "m_01076",
+        "m_01182",
+        "m_01605",
+        "m_02027"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Света",
+        "Свети"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-света-петка": {
+      "canonical_label": "Света Петка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00305"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Света Петка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-светислав": {
+      "canonical_label": "Светислав",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 28,
+      "mention_ids": [
+        "m_01437",
+        "m_01455",
+        "m_01459",
+        "m_01528",
+        "m_01647",
+        "m_01656",
+        "m_01687",
+        "m_01691",
+        "m_01719",
+        "m_01720",
+        "m_01746",
+        "m_01755",
+        "m_01756",
+        "m_01770",
+        "m_01803",
+        "m_01833",
+        "m_01836",
+        "m_01837",
+        "m_01840",
+        "m_01843",
+        "m_01847",
+        "m_01848",
+        "m_01861",
+        "m_01875",
+        "m_02009",
+        "m_02043",
+        "m_02053",
+        "m_02058"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Светислав"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-светислава": {
+      "canonical_label": "Светислава",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 12,
+      "mention_ids": [
+        "m_01509",
+        "m_01527",
+        "m_01627",
+        "m_01641",
+        "m_01654",
+        "m_01751",
+        "m_01754",
+        "m_01781",
+        "m_01782",
+        "m_01789",
+        "m_01852",
+        "m_01927"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Светислава",
+        "Светиславе",
+        "Светиславом"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-светлислав": {
+      "canonical_label": "Светлислав",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_01663",
+        "m_01685",
+        "m_01729",
+        "m_01801"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Светлислав",
+        "Светлислава",
+        "Светлиславе"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-светолик": {
+      "canonical_label": "Светолик",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00154",
+        "m_00157",
+        "m_00166",
+        "m_00167"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Светолика",
+        "Светоличе"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-сика": {
+      "canonical_label": "Сика",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 62,
+      "mention_ids": [
+        "m_00072",
+        "m_00073",
+        "m_00074",
+        "m_00077",
+        "m_00078",
+        "m_00741",
+        "m_00743",
+        "m_00746",
+        "m_00748",
+        "m_00750",
+        "m_00752",
+        "m_00753",
+        "m_00754",
+        "m_00755",
+        "m_00756",
+        "m_00758",
+        "m_00759",
+        "m_00760",
+        "m_00764",
+        "m_00766",
+        "m_00769",
+        "m_00771",
+        "m_00780",
+        "m_00781",
+        "m_00785",
+        "m_00807",
+        "m_00842",
+        "m_01213",
+        "m_01226",
+        "m_01227",
+        "m_01235",
+        "m_01245",
+        "m_01257",
+        "m_01264",
+        "m_01633",
+        "m_01637",
+        "m_01659",
+        "m_01662",
+        "m_01665",
+        "m_01684",
+        "m_01697",
+        "m_01704",
+        "m_01745",
+        "m_01776",
+        "m_01777",
+        "m_01779",
+        "m_01784",
+        "m_01786",
+        "m_01787",
+        "m_01795",
+        "m_01799",
+        "m_01808",
+        "m_01898",
+        "m_01920",
+        "m_01938",
+        "m_01940",
+        "m_02012",
+        "m_02016",
+        "m_02038",
+        "m_02039",
+        "m_02075",
+        "m_02076"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Сика",
+        "Сике",
+        "Сико",
+        "Сику"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-смук": {
+      "canonical_label": "Смук",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 45,
+      "mention_ids": [
+        "m_00548",
+        "m_00584",
+        "m_00736",
+        "m_00739",
+        "m_00805",
+        "m_00809",
+        "m_00811",
+        "m_00823",
+        "m_00838",
+        "m_00845",
+        "m_00897",
+        "m_00945",
+        "m_00967",
+        "m_01003",
+        "m_01005",
+        "m_01008",
+        "m_01009",
+        "m_01013",
+        "m_01016",
+        "m_01025",
+        "m_01026",
+        "m_01030",
+        "m_01033",
+        "m_01035",
+        "m_01037",
+        "m_01048",
+        "m_01063",
+        "m_01186",
+        "m_01196",
+        "m_01220",
+        "m_01385",
+        "m_01386",
+        "m_01512",
+        "m_01517",
+        "m_01536",
+        "m_01552",
+        "m_01649",
+        "m_01712",
+        "m_01718",
+        "m_01832",
+        "m_01855",
+        "m_01943",
+        "m_01950",
+        "m_01964",
+        "m_02018"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Смук",
+        "Смука"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-сотир": {
+      "canonical_label": "Сотир",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00695"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Сотир"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-срба": {
+      "canonical_label": "Срба",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00174",
+        "m_00374",
+        "m_01045",
+        "m_01069"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Срби"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-ставра": {
+      "canonical_label": "Ставра",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01737",
+        "m_01763"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Ставра",
+        "Ставро"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-стефка": {
+      "canonical_label": "Стефка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 11,
+      "mention_ids": [
+        "m_00243",
+        "m_00323",
+        "m_00368",
+        "m_00413",
+        "m_00425",
+        "m_00427",
+        "m_00432",
+        "m_00470",
+        "m_00494",
+        "m_00495",
+        "m_00499"
+      ],
+      "type": "PERS",
+      "variants": [
+        "СтеФка",
+        "СтеФком",
+        "Стефка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-талбот": {
+      "canonical_label": "Талбот",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02051"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Талбота"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-талија": {
+      "canonical_label": "Талија",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01438"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Талије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-тана": {
+      "canonical_label": "Тана",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00761",
+        "m_01241",
+        "m_01242"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Тана",
+        "Тане"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-танча": {
+      "canonical_label": "Танча",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 10,
+      "mention_ids": [
+        "m_01254",
+        "m_01258",
+        "m_01261",
+        "m_01263",
+        "m_01265",
+        "m_01267",
+        "m_01681",
+        "m_01683",
+        "m_01790",
+        "m_01806"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Танча",
+        "Танче",
+        "Танчу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-таска": {
+      "canonical_label": "Таска",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00795"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Таска"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-теофан": {
+      "canonical_label": "Теофан",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00380"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Теофан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-тика": {
+      "canonical_label": "Тика",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00622",
+        "m_01456",
+        "m_01462",
+        "m_01962"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Тике"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-тодора": {
+      "canonical_label": "Тодора",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01916",
+        "m_01917"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Тодору"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-трифун": {
+      "canonical_label": "Трифун",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00215",
+        "m_00249",
+        "m_00252"
+      ],
+      "type": "PERS",
+      "variants": [
+        "ТриФун"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-турк": {
+      "canonical_label": "Турк",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00188",
+        "m_00189",
+        "m_00190"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Турк"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-турчин": {
+      "canonical_label": "Турчин",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00187"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Турчин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-фабијано-фабијани": {
+      "canonical_label": "Фабијано Фабијани",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02047"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Фабијано Фабијани"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-хајд": {
+      "canonical_label": "Хајд",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00289",
+        "m_01557",
+        "m_01673",
+        "m_01749"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Хајд"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-хајнрих": {
+      "canonical_label": "Хајнрих",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01442"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Хајнриха"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-хо": {
+      "canonical_label": "Хо",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00768",
+        "m_00851",
+        "m_00868",
+        "m_01810"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Хо"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-цар-степан": {
+      "canonical_label": "Цар Степан",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01477"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Цар Степан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-цаја": {
+      "canonical_label": "Цаја",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00269",
+        "m_00273"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Цајо"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-чапа": {
+      "canonical_label": "Чапа",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 50,
+      "mention_ids": [
+        "m_00558",
+        "m_00600",
+        "m_00604",
+        "m_00643",
+        "m_00644",
+        "m_00661",
+        "m_00662",
+        "m_00666",
+        "m_00683",
+        "m_00684",
+        "m_00686",
+        "m_00689",
+        "m_00691",
+        "m_00693",
+        "m_00694",
+        "m_00708",
+        "m_00709",
+        "m_00717",
+        "m_00721",
+        "m_00723",
+        "m_00724",
+        "m_00725",
+        "m_00728",
+        "m_00991",
+        "m_00992",
+        "m_00993",
+        "m_00997",
+        "m_00998",
+        "m_00999",
+        "m_01083",
+        "m_01361",
+        "m_01678",
+        "m_01679",
+        "m_01856",
+        "m_01858",
+        "m_01860",
+        "m_01862",
+        "m_01865",
+        "m_01883",
+        "m_01888",
+        "m_01928",
+        "m_01955",
+        "m_01956",
+        "m_01958",
+        "m_01968",
+        "m_01974",
+        "m_01975",
+        "m_01984",
+        "m_01985",
+        "m_01986"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Чапа",
+        "Чапе",
+        "Чапи",
+        "Чапо",
+        "Чапом",
+        "Чапу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јанаћко": {
+      "canonical_label": "Јанаћко",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00483"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јанаћка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јелесије": {
+      "canonical_label": "Јелесије",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00288"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јелесија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јов": {
+      "canonical_label": "Јов",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00218"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јова"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јован": {
+      "canonical_label": "Јован",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C5"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00520",
+        "m_00943",
+        "m_02045"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јован"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јован-поповић": {
+      "canonical_label": "Јован Поповић",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01151"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јован Поповић"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јована": {
+      "canonical_label": "Јована",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00875",
+        "m_01440"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јована",
+        "Јоване"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јованка": {
+      "canonical_label": "Јованка",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_02048",
+        "m_02049",
+        "m_02052"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јованка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јордан": {
+      "canonical_label": "Јордан",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00951",
+        "m_01166",
+        "m_01175"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јордан"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јордан-цонић": {
+      "canonical_label": "Јордан Цонић",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01167"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јордан Цонић"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јордана": {
+      "canonical_label": "Јордана",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00069",
+        "m_00133",
+        "m_01044",
+        "m_01080",
+        "m_01171"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јордана"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "pers-јулија": {
+      "canonical_label": "Јулија",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01534"
+      ],
+      "type": "PERS",
+      "variants": [
+        "Јулије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-адвокат": {
+      "canonical_label": "адвокат",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00924",
+        "m_01170",
+        "m_01370",
+        "m_01947",
+        "m_01948"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "адвокат",
+        "адвоката",
+        "адвокати"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-апотекарин": {
+      "canonical_label": "апотекарин",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01223"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "апотекарин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ашчија": {
+      "canonical_label": "ашчија",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 6,
+      "mention_ids": [
+        "m_00598",
+        "m_00888",
+        "m_00890",
+        "m_00968",
+        "m_01379",
+        "m_01395"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ашчија",
+        "ашчије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-барон": {
+      "canonical_label": "барон",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00544",
+        "m_00545"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "барона",
+        "бароне"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-берберин": {
+      "canonical_label": "берберин",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01319"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "берберина"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-богословац": {
+      "canonical_label": "богословац",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01931"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "богословац"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-бућмеџија": {
+      "canonical_label": "бућмеџија",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 6,
+      "mention_ids": [
+        "m_00762",
+        "m_01243",
+        "m_01244",
+        "m_01255",
+        "m_01259",
+        "m_01807"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "бућмеџија",
+        "бућмеџије",
+        "бућмеџију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-буџаклија": {
+      "canonical_label": "буџаклија",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01169"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "буџаклија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-верглати": {
+      "canonical_label": "верглати",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00192"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "верглаш"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-верглаш": {
+      "canonical_label": "верглаш",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00152",
+        "m_00158",
+        "m_00168"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "верглаш"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ветеринар": {
+      "canonical_label": "ветеринар",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00212",
+        "m_00248",
+        "m_00258"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ветеринар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ветеринарка": {
+      "canonical_label": "ветеринарка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00264",
+        "m_00266",
+        "m_00276",
+        "m_00279"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ветеринарка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-владика": {
+      "canonical_label": "владика",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00923",
+        "m_00947",
+        "m_01329",
+        "m_01935",
+        "m_02062",
+        "m_02063",
+        "m_02068"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Владику",
+        "владика",
+        "владике",
+        "владику",
+        "владици"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-војник": {
+      "canonical_label": "војник",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_01276",
+        "m_01278",
+        "m_01287"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Војник",
+        "војник"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-г": {
+      "canonical_label": "г",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 70,
+      "mention_ids": [
+        "m_00153",
+        "m_00156",
+        "m_00159",
+        "m_00161",
+        "m_00163",
+        "m_00165",
+        "m_00210",
+        "m_00214",
+        "m_00217",
+        "m_00222",
+        "m_00226",
+        "m_00228",
+        "m_00235",
+        "m_00241",
+        "m_00246",
+        "m_00256",
+        "m_00280",
+        "m_00282",
+        "m_00284",
+        "m_00295",
+        "m_00298",
+        "m_00302",
+        "m_00311",
+        "m_00314",
+        "m_00316",
+        "m_00321",
+        "m_00340",
+        "m_00353",
+        "m_00359",
+        "m_00371",
+        "m_00384",
+        "m_00386",
+        "m_00391",
+        "m_00396",
+        "m_00404",
+        "m_00407",
+        "m_00421",
+        "m_00439",
+        "m_00442",
+        "m_00445",
+        "m_00448",
+        "m_00456",
+        "m_00466",
+        "m_00473",
+        "m_00477",
+        "m_00479",
+        "m_00500",
+        "m_00502",
+        "m_00511",
+        "m_00517",
+        "m_00529",
+        "m_00531",
+        "m_00541",
+        "m_00607",
+        "m_00613",
+        "m_00640",
+        "m_00664",
+        "m_00703",
+        "m_00704",
+        "m_00710",
+        "m_00731",
+        "m_01122",
+        "m_01126",
+        "m_01333",
+        "m_01338",
+        "m_01343",
+        "m_01348",
+        "m_01350",
+        "m_01867",
+        "m_01989"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Г.",
+        "г."
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-г-ца": {
+      "canonical_label": "г-ца",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00496",
+        "m_00733"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "г-ца"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-г-ђа": {
+      "canonical_label": "г-ђа",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 21,
+      "mention_ids": [
+        "m_00275",
+        "m_00278",
+        "m_00294",
+        "m_00324",
+        "m_00339",
+        "m_00342",
+        "m_00349",
+        "m_00351",
+        "m_00357",
+        "m_00361",
+        "m_00364",
+        "m_00369",
+        "m_00399",
+        "m_00412",
+        "m_00426",
+        "m_00433",
+        "m_00469",
+        "m_00485",
+        "m_00487",
+        "m_00504",
+        "m_00507"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "г-ђа"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-газда": {
+      "canonical_label": "газда",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 29,
+      "mention_ids": [
+        "m_00004",
+        "m_00005",
+        "m_00083",
+        "m_00086",
+        "m_00090",
+        "m_00094",
+        "m_00104",
+        "m_00106",
+        "m_00109",
+        "m_00112",
+        "m_00115",
+        "m_00117",
+        "m_00119",
+        "m_00122",
+        "m_00127",
+        "m_00131",
+        "m_00138",
+        "m_00142",
+        "m_00148",
+        "m_00171",
+        "m_00180",
+        "m_00402",
+        "m_00513",
+        "m_00533",
+        "m_00538",
+        "m_00898",
+        "m_00905",
+        "m_00909",
+        "m_01096"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Газда",
+        "газда",
+        "газде"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-гардиста": {
+      "canonical_label": "гардиста",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00925",
+        "m_01183"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "гардиста",
+        "гардисти"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-глумац": {
+      "canonical_label": "глумац",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02074"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "глумац"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-господар": {
+      "canonical_label": "господар",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00008",
+        "m_00084"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "господар",
+        "господару"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-господин": {
+      "canonical_label": "господин",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3",
+        "SRP18950_C4",
+        "SRP18950_C5"
+      ],
+      "mention_count": 140,
+      "mention_ids": [
+        "m_00220",
+        "m_00259",
+        "m_00291",
+        "m_00328",
+        "m_00332",
+        "m_00338",
+        "m_00389",
+        "m_00393",
+        "m_00395",
+        "m_00419",
+        "m_00423",
+        "m_00441",
+        "m_00444",
+        "m_00471",
+        "m_00526",
+        "m_00528",
+        "m_00611",
+        "m_00615",
+        "m_00618",
+        "m_00621",
+        "m_00628",
+        "m_00642",
+        "m_00645",
+        "m_00651",
+        "m_00690",
+        "m_00692",
+        "m_00871",
+        "m_01111",
+        "m_01115",
+        "m_01130",
+        "m_01137",
+        "m_01140",
+        "m_01142",
+        "m_01144",
+        "m_01146",
+        "m_01147",
+        "m_01153",
+        "m_01154",
+        "m_01155",
+        "m_01159",
+        "m_01160",
+        "m_01162",
+        "m_01172",
+        "m_01173",
+        "m_01174",
+        "m_01176",
+        "m_01177",
+        "m_01185",
+        "m_01187",
+        "m_01188",
+        "m_01192",
+        "m_01194",
+        "m_01201",
+        "m_01202",
+        "m_01203",
+        "m_01206",
+        "m_01208",
+        "m_01209",
+        "m_01214",
+        "m_01218",
+        "m_01236",
+        "m_01239",
+        "m_01240",
+        "m_01246",
+        "m_01247",
+        "m_01269",
+        "m_01271",
+        "m_01275",
+        "m_01279",
+        "m_01281",
+        "m_01286",
+        "m_01290",
+        "m_01291",
+        "m_01293",
+        "m_01295",
+        "m_01300",
+        "m_01301",
+        "m_01307",
+        "m_01309",
+        "m_01310",
+        "m_01324",
+        "m_01330",
+        "m_01342",
+        "m_01345",
+        "m_01353",
+        "m_01356",
+        "m_01358",
+        "m_01360",
+        "m_01363",
+        "m_01366",
+        "m_01372",
+        "m_01374",
+        "m_01376",
+        "m_01380",
+        "m_01381",
+        "m_01387",
+        "m_01392",
+        "m_01394",
+        "m_01397",
+        "m_01399",
+        "m_01415",
+        "m_01418",
+        "m_01424",
+        "m_01428",
+        "m_01431",
+        "m_01446",
+        "m_01470",
+        "m_01475",
+        "m_01484",
+        "m_01490",
+        "m_01504",
+        "m_01513",
+        "m_01526",
+        "m_01540",
+        "m_01542",
+        "m_01610",
+        "m_01618",
+        "m_01619",
+        "m_01624",
+        "m_01630",
+        "m_01631",
+        "m_01636",
+        "m_01639",
+        "m_01644",
+        "m_01645",
+        "m_01646",
+        "m_01650",
+        "m_01669",
+        "m_01674",
+        "m_01692",
+        "m_01694",
+        "m_01699",
+        "m_01701",
+        "m_01724",
+        "m_01738",
+        "m_01741",
+        "m_01772",
+        "m_01827",
+        "m_01979",
+        "m_02024"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Господин",
+        "господин",
+        "господина",
+        "господине",
+        "господином",
+        "господину"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-госпођа": {
+      "canonical_label": "госпођа",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2"
+      ],
+      "mention_count": 16,
+      "mention_ids": [
+        "m_00213",
+        "m_00230",
+        "m_00234",
+        "m_00300",
+        "m_00304",
+        "m_00308",
+        "m_00358",
+        "m_00435",
+        "m_00491",
+        "m_00543",
+        "m_00546",
+        "m_00857",
+        "m_00858",
+        "m_00863",
+        "m_00864",
+        "m_00865"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Госпођа",
+        "госпођа",
+        "госпођо",
+        "госпођом",
+        "госпођу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-госпођица": {
+      "canonical_label": "госпођица",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00334",
+        "m_00963",
+        "m_01492"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "госпођица",
+        "госпођице"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-госпођице": {
+      "canonical_label": "Госпођице",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00436"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Госпођице"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-госпоја": {
+      "canonical_label": "госпоја",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 17,
+      "mention_ids": [
+        "m_00251",
+        "m_00268",
+        "m_00272",
+        "m_00348",
+        "m_00363",
+        "m_00414",
+        "m_00417",
+        "m_00464",
+        "m_00481",
+        "m_00486",
+        "m_00506",
+        "m_00510",
+        "m_00859",
+        "m_00860",
+        "m_00861",
+        "m_01632",
+        "m_01655"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Госпоја",
+        "Госпоју",
+        "госпоја",
+        "госпоје",
+        "госпојом",
+        "госпоју"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-гђа": {
+      "canonical_label": "Гђа",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00224",
+        "m_00263",
+        "m_00265"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Гђа",
+        "гђа"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-дати": {
+      "canonical_label": "дати",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01850"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "даде"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-деловоткиња": {
+      "canonical_label": "деловоткиња",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00271"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "деловоткиња"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-доктор": {
+      "canonical_label": "доктор",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00553",
+        "m_00571"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "доктора",
+        "доктору"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-доктур": {
+      "canonical_label": "доктур",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00260",
+        "m_00554",
+        "m_00566",
+        "m_00567"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "доктур",
+        "доктуре",
+        "доктури"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-домаћин": {
+      "canonical_label": "домаћин",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00200"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "домаћин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-дугмеџија": {
+      "canonical_label": "дугмеџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00670",
+        "m_00672",
+        "m_00676",
+        "m_00815"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "дугмеџија",
+        "дугмеџију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-екимин": {
+      "canonical_label": "екимин",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00555",
+        "m_00556",
+        "m_00559"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "екимин",
+        "екимина",
+        "екимини"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ефендија": {
+      "canonical_label": "ефендија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00114"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ефендија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-занатлија": {
+      "canonical_label": "занатлија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00573"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "занатлије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-инџилир": {
+      "canonical_label": "инџилир",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00926",
+        "m_01932"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "инџилир",
+        "инџилири"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-казначеј": {
+      "canonical_label": "казначеј",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 27,
+      "mention_ids": [
+        "m_00233",
+        "m_00309",
+        "m_00317",
+        "m_00345",
+        "m_00346",
+        "m_00347",
+        "m_00398",
+        "m_00401",
+        "m_00418",
+        "m_00422",
+        "m_00454",
+        "m_00455",
+        "m_00460",
+        "m_00462",
+        "m_00463",
+        "m_00532",
+        "m_00537",
+        "m_00610",
+        "m_00614",
+        "m_00623",
+        "m_00627",
+        "m_00641",
+        "m_00648",
+        "m_00665",
+        "m_00705",
+        "m_00730",
+        "m_00732"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "казначеј",
+        "казначеја",
+        "казначеје"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-казначејка": {
+      "canonical_label": "казначејка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 7,
+      "mention_ids": [
+        "m_00350",
+        "m_00352",
+        "m_00365",
+        "m_00370",
+        "m_00400",
+        "m_00482",
+        "m_00508"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "казначејка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-калуђер": {
+      "canonical_label": "калуђер",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00797"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "калуђер"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-калуђерица": {
+      "canonical_label": "калуђерица",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01792"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "калуђерица"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-калфа": {
+      "canonical_label": "калфа",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00587"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "калфа"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-касирка": {
+      "canonical_label": "касирка",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02072"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "касирку"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-кафеџија": {
+      "canonical_label": "кафеџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00552"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "кафеџији"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-клисар": {
+      "canonical_label": "клисар",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01328"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "клисар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-кмет": {
+      "canonical_label": "кмет",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00042"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "кмет"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-комесар": {
+      "canonical_label": "комесар",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01814"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "комесара"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-кочијаш": {
+      "canonical_label": "кочијаш",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01866",
+        "m_01881"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "кочијашима"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-кочијаши": {
+      "canonical_label": "Кочијаши",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01891",
+        "m_01966"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Кочијаши"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-краљ": {
+      "canonical_label": "Краљ",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 6,
+      "mention_ids": [
+        "m_00658",
+        "m_00685",
+        "m_00698",
+        "m_00699",
+        "m_00702",
+        "m_00707"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Краљ"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-кривокапче": {
+      "canonical_label": "Кривокапче",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01168"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Кривокапче"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-куварица": {
+      "canonical_label": "куварица",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00599"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "куварице"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-кујунџија": {
+      "canonical_label": "кујунџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00675",
+        "m_00680",
+        "m_00813",
+        "m_00814"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "кујунџија",
+        "кујунџију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-лекар": {
+      "canonical_label": "лекар",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00561",
+        "m_00562",
+        "m_00563",
+        "m_00564",
+        "m_00568"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "лекар",
+        "лекара",
+        "лекару"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-лецедер": {
+      "canonical_label": "лецедер",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00489"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "лецедер"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ликерџија": {
+      "canonical_label": "ликерџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00484"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ликерџије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-лиферант": {
+      "canonical_label": "лиферант",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 6,
+      "mention_ids": [
+        "m_00216",
+        "m_00250",
+        "m_00253",
+        "m_00516",
+        "m_00535",
+        "m_00536"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "лиФерант",
+        "лиФеранти",
+        "лиферант",
+        "лиферантом"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-лорд": {
+      "canonical_label": "лорд",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02050"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "лорда"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-маршал": {
+      "canonical_label": "маршал",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00687"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "маршал"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-мајстор": {
+      "canonical_label": "мајстор",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 19,
+      "mention_ids": [
+        "m_00020",
+        "m_00025",
+        "m_00031",
+        "m_00035",
+        "m_00052",
+        "m_00067",
+        "m_00193",
+        "m_00207",
+        "m_00262",
+        "m_00312",
+        "m_00550",
+        "m_00597",
+        "m_00900",
+        "m_00901",
+        "m_00903",
+        "m_01403",
+        "m_01616",
+        "m_01822",
+        "m_01825"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Мајстор",
+        "мајстор",
+        "мајстори"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-медецинар": {
+      "canonical_label": "медецинар",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02034"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "медецинара"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-медицинар": {
+      "canonical_label": "медицинар",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02036"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "медицинар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-механџија": {
+      "canonical_label": "механџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00569"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "механџији"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-модискиња": {
+      "canonical_label": "модискиња",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00169"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "модискиње"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-наредник": {
+      "canonical_label": "наредник",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01184",
+        "m_01904"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "наредник",
+        "наредника"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-начелник": {
+      "canonical_label": "начелник",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00160",
+        "m_00162",
+        "m_00164",
+        "m_00221",
+        "m_00223"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "начелник",
+        "начелника"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ножар": {
+      "canonical_label": "ножар",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02055"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ножар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-одборник": {
+      "canonical_label": "одборник",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01288"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "одборник"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-офицер": {
+      "canonical_label": "офицер",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00668",
+        "m_00697"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Офицер",
+        "офицер"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-официр": {
+      "canonical_label": "официр",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02030"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "официра"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-официра": {
+      "canonical_label": "оФицира",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02023"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "оФицира"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-пандур": {
+      "canonical_label": "пандур",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 21,
+      "mention_ids": [
+        "m_01106",
+        "m_01107",
+        "m_01108",
+        "m_01114",
+        "m_01118",
+        "m_01303",
+        "m_01323",
+        "m_01547",
+        "m_01571",
+        "m_01574",
+        "m_01585",
+        "m_01586",
+        "m_01587",
+        "m_01715",
+        "m_01717",
+        "m_01739",
+        "m_01743",
+        "m_01748",
+        "m_01764",
+        "m_01768",
+        "m_02081"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Пандури",
+        "пандур",
+        "пандура",
+        "пандуре",
+        "пандури",
+        "пандурима",
+        "пандуром"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-пандурина": {
+      "canonical_label": "пандурина",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01577"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "пандурини"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-паракувар": {
+      "canonical_label": "паракувар",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01378"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "паракувар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-пеливан": {
+      "canonical_label": "пеливан",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_01205",
+        "m_01207",
+        "m_01210",
+        "m_01230"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "пеливан",
+        "пеливана"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-писар": {
+      "canonical_label": "писар",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 14,
+      "mention_ids": [
+        "m_00219",
+        "m_00307",
+        "m_00431",
+        "m_01124",
+        "m_01302",
+        "m_01317",
+        "m_01320",
+        "m_01321",
+        "m_01439",
+        "m_01541",
+        "m_01544",
+        "m_01546",
+        "m_01628",
+        "m_01742"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "писар",
+        "писара",
+        "писару"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-писарка": {
+      "canonical_label": "писарка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00225"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "писарка"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-побратити": {
+      "canonical_label": "побратити",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00955",
+        "m_01879"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "побратим"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-поп": {
+      "canonical_label": "поп",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00060",
+        "m_00063",
+        "m_00065",
+        "m_00066"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "поп",
+        "попова",
+        "попови"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-попасти": {
+      "canonical_label": "попасти",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01672"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "попа"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-попити": {
+      "canonical_label": "попити",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00277",
+        "m_01204"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "попи"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-пољак": {
+      "canonical_label": "пољак",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00810"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "пољак"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-председник": {
+      "canonical_label": "председник",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 89,
+      "mention_ids": [
+        "m_01120",
+        "m_01123",
+        "m_01127",
+        "m_01132",
+        "m_01134",
+        "m_01136",
+        "m_01139",
+        "m_01141",
+        "m_01145",
+        "m_01149",
+        "m_01157",
+        "m_01164",
+        "m_01195",
+        "m_01200",
+        "m_01224",
+        "m_01234",
+        "m_01268",
+        "m_01273",
+        "m_01284",
+        "m_01299",
+        "m_01305",
+        "m_01314",
+        "m_01316",
+        "m_01318",
+        "m_01322",
+        "m_01327",
+        "m_01331",
+        "m_01334",
+        "m_01339",
+        "m_01344",
+        "m_01349",
+        "m_01351",
+        "m_01354",
+        "m_01365",
+        "m_01371",
+        "m_01382",
+        "m_01396",
+        "m_01405",
+        "m_01411",
+        "m_01422",
+        "m_01426",
+        "m_01432",
+        "m_01434",
+        "m_01445",
+        "m_01447",
+        "m_01448",
+        "m_01460",
+        "m_01461",
+        "m_01465",
+        "m_01468",
+        "m_01474",
+        "m_01476",
+        "m_01479",
+        "m_01485",
+        "m_01491",
+        "m_01508",
+        "m_01514",
+        "m_01516",
+        "m_01524",
+        "m_01543",
+        "m_01550",
+        "m_01553",
+        "m_01555",
+        "m_01556",
+        "m_01589",
+        "m_01617",
+        "m_01638",
+        "m_01651",
+        "m_01653",
+        "m_01668",
+        "m_01671",
+        "m_01708",
+        "m_01714",
+        "m_01721",
+        "m_01725",
+        "m_01726",
+        "m_01728",
+        "m_01736",
+        "m_01747",
+        "m_01780",
+        "m_01788",
+        "m_01794",
+        "m_01796",
+        "m_01828",
+        "m_01868",
+        "m_01869",
+        "m_01874",
+        "m_01981",
+        "m_01983"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Председник",
+        "председник",
+        "председника",
+        "председником",
+        "председнику",
+        "председниче"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-преседник": {
+      "canonical_label": "преседник",
+      "chapters": [
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00921",
+        "m_01419"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "преседници",
+        "преседниче"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-приседник": {
+      "canonical_label": "приседник",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 32,
+      "mention_ids": [
+        "m_01112",
+        "m_01143",
+        "m_01148",
+        "m_01161",
+        "m_01248",
+        "m_01282",
+        "m_01292",
+        "m_01308",
+        "m_01312",
+        "m_01325",
+        "m_01346",
+        "m_01357",
+        "m_01364",
+        "m_01388",
+        "m_01404",
+        "m_01429",
+        "m_01451",
+        "m_01493",
+        "m_01505",
+        "m_01572",
+        "m_01576",
+        "m_01594",
+        "m_01611",
+        "m_01620",
+        "m_01634",
+        "m_01693",
+        "m_01698",
+        "m_01700",
+        "m_01702",
+        "m_01773",
+        "m_01815",
+        "m_01845"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "приседник",
+        "приседника",
+        "приседниче"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-пуковник": {
+      "canonical_label": "пуковник",
+      "chapters": [
+        "SRP18950_C2"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00922"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "пуковници"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-сарафин": {
+      "canonical_label": "сарафин",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00825"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Сарафин"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-сељак": {
+      "canonical_label": "сељак",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C4"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00041",
+        "m_00590",
+        "m_00594",
+        "m_01996"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "сељак",
+        "сељака",
+        "сељаци"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-скелеџија": {
+      "canonical_label": "скелеџија",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01467"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "скелеџија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-слуга": {
+      "canonical_label": "слуга",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 3,
+      "mention_ids": [
+        "m_00003",
+        "m_00006",
+        "m_00509"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Слуге",
+        "слуге",
+        "слугу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-служитељ": {
+      "canonical_label": "служитељ",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01567"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "служитеља"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-стар-даскало": {
+      "canonical_label": "стар даскало",
+      "chapters": [
+        "SRP18950_C4"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01934"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "старога даскала"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-судија": {
+      "canonical_label": "судија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00229",
+        "m_00286",
+        "m_00290",
+        "m_00293",
+        "m_00303"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "судија"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-тамничарка": {
+      "canonical_label": "тамничарка",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00757"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "тамничарке"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-трговац": {
+      "canonical_label": "трговац",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C4"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00089",
+        "m_00572",
+        "m_02006",
+        "m_02007"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "трговац",
+        "трговца",
+        "трговци"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-туфекџија": {
+      "canonical_label": "туфекџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00715"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "туфекџију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-управитељ": {
+      "canonical_label": "управитељ",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_02069",
+        "m_02071"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "управитељ"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-учити": {
+      "canonical_label": "учити",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00816",
+        "m_01014",
+        "m_01660",
+        "m_01676"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "учи"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-фармацеут": {
+      "canonical_label": "фармацеут",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_02022",
+        "m_02026"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "фармацеута",
+        "фармацеуту"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-физикус": {
+      "canonical_label": "физикус",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00236",
+        "m_00354",
+        "m_00360",
+        "m_00503",
+        "m_00505"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "физикус"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-фрајлица": {
+      "canonical_label": "фрајлица",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00779"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "фрајлици"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-фурунџија": {
+      "canonical_label": "фурунџија",
+      "chapters": [
+        "SRP18950_C2"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00930"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "фурунџију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-хаџи-": {
+      "canonical_label": "Хаџи-",
+      "chapters": [
+        "SRP18950_C3",
+        "SRP18950_C4"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_01051",
+        "m_01903"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Хаџи-"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-хемичар": {
+      "canonical_label": "хемичар",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00596"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "хемичара"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-хотелијер": {
+      "canonical_label": "хотелијер",
+      "chapters": [
+        "SRP18950_C5"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_02073"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "хотелијера"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-хоџа": {
+      "canonical_label": "хоџа",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00064"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "хоџа"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-цар": {
+      "canonical_label": "Цар",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00657",
+        "m_01110"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Цар",
+        "цар"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-чиновник": {
+      "canonical_label": "чиновник",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3",
+        "SRP18950_C5"
+      ],
+      "mention_count": 4,
+      "mention_ids": [
+        "m_00195",
+        "m_00527",
+        "m_01304",
+        "m_02033"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "чиновник",
+        "чиновници"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-чорбаџи": {
+      "canonical_label": "чорбаџи",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C4"
+      ],
+      "mention_count": 5,
+      "mention_ids": [
+        "m_00099",
+        "m_00817",
+        "m_00821",
+        "m_00828",
+        "m_01913"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Чорбаџи",
+        "чорбаџи"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-шегрт": {
+      "canonical_label": "шегрт",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C2",
+        "SRP18950_C3"
+      ],
+      "mention_count": 13,
+      "mention_ids": [
+        "m_00018",
+        "m_00045",
+        "m_00046",
+        "m_00048",
+        "m_00049",
+        "m_00058",
+        "m_00199",
+        "m_00204",
+        "m_00205",
+        "m_00908",
+        "m_00912",
+        "m_00913",
+        "m_00989"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "Шегрта",
+        "шегрт",
+        "шегрта",
+        "шегрте",
+        "шегртом",
+        "шегрту"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-шегрче": {
+      "canonical_label": "шегрче",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00451"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "шегрче"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-шпекулант-и-лиферант": {
+      "canonical_label": "шпекулант и лиферант",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00515"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "шпекуланта и лиферанта"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-штумадла": {
+      "canonical_label": "штумадла",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01666"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "штумадлу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-јорганџија": {
+      "canonical_label": "јорганџија",
+      "chapters": [
+        "SRP18950_C1",
+        "SRP18950_C3"
+      ],
+      "mention_count": 8,
+      "mention_ids": [
+        "m_00013",
+        "m_00016",
+        "m_00051",
+        "m_00202",
+        "m_01021",
+        "m_01094",
+        "m_01117",
+        "m_01566"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "јорганџија",
+        "јорганџије"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ћата": {
+      "canonical_label": "ћата",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01539"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ћато"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ћебабџија": {
+      "canonical_label": "ћебабџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_00570"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ћебабџији"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "role-ћеманеџија": {
+      "canonical_label": "ћеманеџија",
+      "chapters": [
+        "SRP18950_C1"
+      ],
+      "mention_count": 2,
+      "mention_ids": [
+        "m_00589",
+        "m_00593"
+      ],
+      "type": "ROLE",
+      "variants": [
+        "ћеманеџије",
+        "ћеманеџију"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "work-лаворика-и-просијачки-штап": {
+      "canonical_label": "лаворика и просијачки штап",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01443"
+      ],
+      "type": "WORK",
+      "variants": [
+        "Лаворици и просијачком штапу"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "work-низ-бисера": {
+      "canonical_label": "низ Бисера",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01441"
+      ],
+      "type": "WORK",
+      "variants": [
+        "Низу Бисера"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    },
+    "work-он-алти": {
+      "canonical_label": "Он-Алти",
+      "chapters": [
+        "SRP18950_C3"
+      ],
+      "mention_count": 1,
+      "mention_ids": [
+        "m_01759"
+      ],
+      "type": "WORK",
+      "variants": [
+        "Он-Алти"
+      ],
+      "wikidata_qid": "",
+      "wikidata_status": "not_linked"
+    }
+  },
+  "source": "ELTeC Level2 rs annotations plus optional local review"
+}

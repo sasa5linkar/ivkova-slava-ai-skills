@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Profesor"
+  short_description: "Teaching tasks and assessment design"
+  default_prompt: "Use this skill to create lesson plans, quizzes, essay prompts and classroom activities."

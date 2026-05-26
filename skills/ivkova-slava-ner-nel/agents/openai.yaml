@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava NER NEL"
+  short_description: "Entity mentions and Wikidata review"
+  default_prompt: "Use this skill to inspect named entities, variants, local registry and Wikidata suggestions."

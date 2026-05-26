@@ -1,0 +1,30 @@
+﻿canonical_label	resolved_label	category	status	mention_count	chapters	wikidata_qid	longitude	latitude	note
+Београд	Београд	real_geographic_location	confirmed	4	SRP18950_C3, SRP18950_C5	Q3711	20.4489	44.7866	
+Ниш	Ниш	real_geographic_location	confirmed	3	SRP18950_C1, SRP18950_C3, SRP18950_C4	Q83387	21.8958	43.3209	
+Лондон	Лондон	real_geographic_location	confirmed	1	SRP18950_C1	Q84	-0.1276	51.5072	
+Кутина	Еминова/Прва Кутина	settlement_reference_point	confirmed_reference_point	9	SRP18950_C4		21.9897	43.2791	Text says EMINOVA KUTINA; mapped to the Prva Kutina area near Niška Banja for display.
+Србија	Србија	country_reference_point	confirmed_reference_point	7	SRP18950_C1, SRP18950_C3	Q403	20.9114	44.0165	
+Стамбол	Истанбул/Стамбол	city_reference_point	confirmed_reference_point	6	SRP18950_C1, SRP18950_C3	Q406	28.9784	41.0082	
+Бања	Нишка Бања	spa_town_reference_point	confirmed_reference_point	5	SRP18950_C1, SRP18950_C3, SRP18950_C4	Q954986	22.0061	43.2933	In local Niš context, plain Banja is interpreted as Niška Banja.
+Кула	Ћеле-кула	monument_reference_point	confirmed_reference_point	3	SRP18950_C1, SRP18950_C3, SRP18950_C4	Q336310	21.9239	43.3122	Textual mentions are forms of Ćele-kula/Kele-kula.
+Морава	Велика Морава	river_reference_point	confirmed_reference_point	3	SRP18950_C1, SRP18950_C4	Q213602	21.41	44.6	Ambiguous literary mention; reference point uses Great Morava for map display.
+Дунав	Дунав	river_reference_point	confirmed_reference_point	2	SRP18950_C4	Q1653	20.45	44.82	
+Косово	Косово	region_reference_point	confirmed_reference_point	2	SRP18950_C3	Q1246	20.9	42.6	
+Нишава	Нишава	river_reference_point	confirmed_reference_point	2	SRP18950_C4		21.9	43.32	
+Сува планина	Сува планина	mountain_reference_point	confirmed_reference_point	2	SRP18950_C1		22.1	43.18	
+Јерусалим	Јерусалим	city_reference_point	confirmed_reference_point	1	SRP18950_C1	Q1218	35.2137	31.7683	
+Ћурлина	Ћурлина	settlement_reference_point	confirmed_reference_point	1	SRP18950_C3		21.83	43.18	Village in Doljevac/Nišava; text says the vineyard is in Ćurlina.
+Габровац	Габровац	settlement_reference_point	confirmed_reference_point	1	SRP18950_C3		21.91	43.27	
+Карадаг	Црна Гора / Montenegro	country_reference_point	confirmed_reference_point	1	SRP18950_C1	Q236	19.387	42.708	Karadag is used in the text as the Turkish/Ottoman name for Montenegro.
+Качаник	Качаник	settlement_reference_point	confirmed_reference_point	1	SRP18950_C3		21.26	42.23	
+Ражањ	Ражањ	settlement_reference_point	confirmed_reference_point	1	SRP18950_C4		21.55	43.67	
+Шумадија	Шумадија	region_reference_point	confirmed_reference_point	1	SRP18950_C1	Q190711	20.75	44.1	
+Аман	Аман	possible_false_positive	rejected	7	SRP18950_C1, SRP18950_C3				Interjection in dialogue, not a place.
+Љубиш	Љубиш	possible_false_positive	rejected	1	SRP18950_C5				Verb phrase in 'Ljubiš li me', not the Serbian village.
+Исток	Исток	possible_false_positive	rejected	1	SRP18950_C3				Conceptual direction/cultural East in this sentence, not a concrete map location.
+Поћута	Поћута	possible_false_positive	rejected	1	SRP18950_C1				Verb form in dialogue, not a place.
+Света Никола	Света Никола	possible_false_positive	rejected	1	SRP18950_C1				Saint/holiday mention, not a geographic place.
+Скина	Скина	possible_false_positive	rejected	1	SRP18950_C3				Verb form in dialogue, not a place.
+салте	салте	possible_false_positive	rejected	1	SRP18950_C3				Dialect word, false positive.
+свет Никола	свет Никола	possible_false_positive	rejected	1	SRP18950_C1				Saint/holiday mention, not a geographic place.
+ти	ти	possible_false_positive	rejected	1	SRP18950_C1				Pronoun, false positive.

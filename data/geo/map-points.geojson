@@ -1,0 +1,475 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2137,
+          31.7683
+        ]
+      },
+      "properties": {
+        "id": "geo-001",
+        "label": "Јерусалим",
+        "resolved_label": "Јерусалим",
+        "wikidata_qid": "Q1218",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C1"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "city_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.83,
+          43.18
+        ]
+      },
+      "properties": {
+        "id": "geo-002",
+        "label": "Ћурлина",
+        "resolved_label": "Ћурлина",
+        "wikidata_qid": "",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C3"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "settlement_reference_point",
+        "note": "Village in Doljevac/Nišava; text says the vineyard is in Ćurlina."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0061,
+          43.2933
+        ]
+      },
+      "properties": {
+        "id": "geo-003",
+        "label": "Бања",
+        "resolved_label": "Нишка Бања",
+        "wikidata_qid": "Q954986",
+        "mention_count": 5,
+        "chapters": [
+          "SRP18950_C1",
+          "SRP18950_C3",
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "spa_town_reference_point",
+        "note": "In local Niš context, plain Banja is interpreted as Niška Banja."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4489,
+          44.7866
+        ]
+      },
+      "properties": {
+        "id": "geo-004",
+        "label": "Београд",
+        "resolved_label": "Београд",
+        "wikidata_qid": "Q3711",
+        "mention_count": 4,
+        "chapters": [
+          "SRP18950_C3",
+          "SRP18950_C5"
+        ],
+        "status": "confirmed",
+        "category": "real_geographic_location",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.91,
+          43.27
+        ]
+      },
+      "properties": {
+        "id": "geo-005",
+        "label": "Габровац",
+        "resolved_label": "Габровац",
+        "wikidata_qid": "",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C3"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "settlement_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.45,
+          44.82
+        ]
+      },
+      "properties": {
+        "id": "geo-006",
+        "label": "Дунав",
+        "resolved_label": "Дунав",
+        "wikidata_qid": "Q1653",
+        "mention_count": 2,
+        "chapters": [
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "river_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.387,
+          42.708
+        ]
+      },
+      "properties": {
+        "id": "geo-007",
+        "label": "Карадаг",
+        "resolved_label": "Црна Гора / Montenegro",
+        "wikidata_qid": "Q236",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C1"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "country_reference_point",
+        "note": "Karadag is used in the text as the Turkish/Ottoman name for Montenegro."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.26,
+          42.23
+        ]
+      },
+      "properties": {
+        "id": "geo-008",
+        "label": "Качаник",
+        "resolved_label": "Качаник",
+        "wikidata_qid": "",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C3"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "settlement_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9,
+          42.6
+        ]
+      },
+      "properties": {
+        "id": "geo-009",
+        "label": "Косово",
+        "resolved_label": "Косово",
+        "wikidata_qid": "Q1246",
+        "mention_count": 2,
+        "chapters": [
+          "SRP18950_C3"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "region_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9239,
+          43.3122
+        ]
+      },
+      "properties": {
+        "id": "geo-010",
+        "label": "Кула",
+        "resolved_label": "Ћеле-кула",
+        "wikidata_qid": "Q336310",
+        "mention_count": 3,
+        "chapters": [
+          "SRP18950_C1",
+          "SRP18950_C3",
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "monument_reference_point",
+        "note": "Textual mentions are forms of Ćele-kula/Kele-kula."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9897,
+          43.2791
+        ]
+      },
+      "properties": {
+        "id": "geo-011",
+        "label": "Кутина",
+        "resolved_label": "Еминова/Прва Кутина",
+        "wikidata_qid": "",
+        "mention_count": 9,
+        "chapters": [
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "settlement_reference_point",
+        "note": "Text says EMINOVA KUTINA; mapped to the Prva Kutina area near Niška Banja for display."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5072
+        ]
+      },
+      "properties": {
+        "id": "geo-012",
+        "label": "Лондон",
+        "resolved_label": "Лондон",
+        "wikidata_qid": "Q84",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C1"
+        ],
+        "status": "confirmed",
+        "category": "real_geographic_location",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.41,
+          44.6
+        ]
+      },
+      "properties": {
+        "id": "geo-013",
+        "label": "Морава",
+        "resolved_label": "Велика Морава",
+        "wikidata_qid": "Q213602",
+        "mention_count": 3,
+        "chapters": [
+          "SRP18950_C1",
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "river_reference_point",
+        "note": "Ambiguous literary mention; reference point uses Great Morava for map display."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8958,
+          43.3209
+        ]
+      },
+      "properties": {
+        "id": "geo-014",
+        "label": "Ниш",
+        "resolved_label": "Ниш",
+        "wikidata_qid": "Q83387",
+        "mention_count": 3,
+        "chapters": [
+          "SRP18950_C1",
+          "SRP18950_C3",
+          "SRP18950_C4"
+        ],
+        "status": "confirmed",
+        "category": "real_geographic_location",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9,
+          43.32
+        ]
+      },
+      "properties": {
+        "id": "geo-015",
+        "label": "Нишава",
+        "resolved_label": "Нишава",
+        "wikidata_qid": "",
+        "mention_count": 2,
+        "chapters": [
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "river_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.55,
+          43.67
+        ]
+      },
+      "properties": {
+        "id": "geo-016",
+        "label": "Ражањ",
+        "resolved_label": "Ражањ",
+        "wikidata_qid": "",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C4"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "settlement_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9114,
+          44.0165
+        ]
+      },
+      "properties": {
+        "id": "geo-017",
+        "label": "Србија",
+        "resolved_label": "Србија",
+        "wikidata_qid": "Q403",
+        "mention_count": 7,
+        "chapters": [
+          "SRP18950_C1",
+          "SRP18950_C3"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "country_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9784,
+          41.0082
+        ]
+      },
+      "properties": {
+        "id": "geo-018",
+        "label": "Стамбол",
+        "resolved_label": "Истанбул/Стамбол",
+        "wikidata_qid": "Q406",
+        "mention_count": 6,
+        "chapters": [
+          "SRP18950_C1",
+          "SRP18950_C3"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "city_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1,
+          43.18
+        ]
+      },
+      "properties": {
+        "id": "geo-019",
+        "label": "Сува планина",
+        "resolved_label": "Сува планина",
+        "wikidata_qid": "",
+        "mention_count": 2,
+        "chapters": [
+          "SRP18950_C1"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "mountain_reference_point",
+        "note": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.75,
+          44.1
+        ]
+      },
+      "properties": {
+        "id": "geo-020",
+        "label": "Шумадија",
+        "resolved_label": "Шумадија",
+        "wikidata_qid": "Q190711",
+        "mention_count": 1,
+        "chapters": [
+          "SRP18950_C1"
+        ],
+        "status": "confirmed_reference_point",
+        "category": "region_reference_point",
+        "note": ""
+      }
+    }
+  ]
+}

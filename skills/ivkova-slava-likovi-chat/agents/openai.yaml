@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Likovi Chat"
+  short_description: "Grounded role-play with characters"
+  default_prompt: "Use this skill to simulate characters while staying grounded in text segments."

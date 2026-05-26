@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Lingvista"
+  short_description: "POS and lemma analysis for the text"
+  default_prompt: "Use this skill to inspect lemmas, POS tags, word frequencies and linguistic patterns."
