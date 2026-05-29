@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="SRP18950" xml:lang="sr">
+  <text>
+    <body>
+      <div xml:id="SRP18950_C1" type="chapter">
+        <pb n="1" />
+        <head>
+          <s xml:id="s_1"><w pos="NOUN" lemma="глава" xml:id="w_1">ГЛАВА</w></s>
+        </head>
+        <p xml:id="p_1">
+          <s xml:id="s_2">
+            <rs type="PERS"><w pos="PROPN" lemma="Ивко" xml:id="w_2">Ивко</w></rs>
+            <w pos="VERB" lemma="ићи" xml:id="w_3">иде</w>
+            <w pos="ADP" lemma="у" xml:id="w_4">у</w>
+            <rs type="LOC"><w pos="PROPN" lemma="Ниш" xml:id="w_5">Ниш</w></rs>
+            <pc pos="PUNCT" xml:id="w_6">.</pc>
+          </s>
+          <s xml:id="s_3">
+            <rs type="LOC"><w pos="PROPN" lemma="Аман" xml:id="w_7">Аман</w></rs>
+            <pc pos="PUNCT" xml:id="w_8">!</pc>
+          </s>
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>
