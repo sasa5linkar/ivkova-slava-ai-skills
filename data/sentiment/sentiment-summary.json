@@ -1,0 +1,19 @@
+{
+  "lemma_count": 36406,
+  "matched_segment_count": 286,
+  "matched_sentence_count": 3175,
+  "method": "Cyrillic token lemmas are transliterated to Serbian Latin, matched against A7 Lemme literals, averaged per lemma across all matching lexicon rows, then averaged across matched sentence tokens.",
+  "segment_count": 286,
+  "segment_label_counts": {
+    "negative": 73,
+    "positive": 213
+  },
+  "sentence_count": 3396,
+  "sentence_label_counts": {
+    "negative": 1389,
+    "positive": 1786,
+    "unmatched": 221
+  },
+  "source_lexicon": "E:\\Github\\ivkova-slava-ai-skills\\data\\sentiment\\srbsentiwordnet_a7.csv",
+  "threshold": 0.0
+}

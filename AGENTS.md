@@ -10,6 +10,7 @@ This repository turns the ELTeC Level2 TEI edition of Stevan Sremac's `Ivkova sl
 4. `data/nel/entity-registry.json` for local entity grouping.
 5. `data/nel/entity-segments.json` for "find all segments where entity X appears".
 6. `data/geo/locations-review.tsv` and `data/geo/map-points.json` for map tasks.
+7. `data/sentiment/srbsentiwordnet_a7.csv` for SerbianSentiWordNET A7 synset sentiment scores.
 
 ## Grounding Rules
 
@@ -21,6 +22,7 @@ This repository turns the ELTeC Level2 TEI edition of Stevan Sremac's `Ivkova sl
 - Treat `rejected` geo rows as annotation noise or non-geographic usage; do not put them on the map.
 - Do not rerun optional NEL during a live demo unless the user explicitly asks for it.
 - For character/entity segment lookup, use `entity-segments.json`; do not approximate with wildcard text search unless explicitly requested.
+- Treat `data/sentiment/srbsentiwordnet_a7.csv` as an external sentiment lexicon, not as textual evidence from `Ivkova slava`.
 
 ## Serbian Text And PowerShell
 
@@ -38,6 +40,7 @@ Use `uv run ...` if `uv` is installed. If it is not installed, use the current P
 python scripts\build_l2_pack.py
 python scripts\build_nel_registry.py
 python scripts\build_geo_index.py
+python scripts\build_sentiment_scores.py
 python -m pytest
 ```
 

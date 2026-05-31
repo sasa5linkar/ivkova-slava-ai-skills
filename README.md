@@ -16,6 +16,7 @@ Level2 already contains tokenization, sentences, POS tags, lemmas and NER-like `
 - `data/nel/` local entity registry and optional Wikidata suggestions.
 - `data/nel/entity-segments.json` lookup from canonical entity IDs to segment IDs.
 - `data/geo/` map points, location review table and literary spaces.
+- `data/sentiment/` SerbianSentiWordNET A7 synset-level sentiment table.
 - `data/stats/` lemma, POS, entity and collocation frequencies.
 - `skills/` Codex skills for analysis, linguistics, NER/NEL, map work, character chat, teaching and verification.
 - `prompts/` short demo prompts for projection.
@@ -28,6 +29,7 @@ Level2 already contains tokenization, sentences, POS tags, lemmas and NER-like `
 python scripts\build_l2_pack.py
 python scripts\build_nel_registry.py
 python scripts\build_geo_index.py
+python scripts\build_sentiment_scores.py
 python -m pytest
 ```
 
