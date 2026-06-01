@@ -19,6 +19,9 @@ def test_generated_core_files_exist():
         "data/linguistic/tokens.jsonl",
         "data/linguistic/sentences.jsonl",
         "data/linguistic/entities.jsonl",
+        "data/morphology/token-morphology.jsonl",
+        "data/morphology/unitex-candidates.jsonl",
+        "data/morphology/morphology-summary.json",
         "data/nel/entity-registry.json",
         "data/nel/entity-segments.json",
         "data/geo/locations-review.tsv",
@@ -78,6 +81,26 @@ def test_all_skill_files_have_frontmatter():
             assert text.startswith("---\n")
             assert "description:" in text
             assert "[TODO" not in text
+
+
+def test_morphology_pack_is_complete_and_utf8_clean():
+    token_rows = read_jsonl(ROOT / "data/morphology/token-morphology.jsonl")
+    summary = json.loads((ROOT / "data/morphology/morphology-summary.json").read_text(encoding="utf-8"))
+    word_tokens = [row for row in read_jsonl(ROOT / "data/linguistic/tokens.jsonl") if row["kind"] == "w"]
+
+    assert len(token_rows) == len(word_tokens)
+    assert summary["word_tokens"] == len(word_tokens)
+    assert all(row["token_id"].startswith("w_") for row in token_rows[:100])
+    assert all(row["segment_id"].startswith("SRP18950_") for row in token_rows[:100])
+    assert "\ufffd" not in (ROOT / "data/morphology/token-morphology.jsonl").read_text(encoding="utf-8")
+    assert "\ufffd" not in (ROOT / "data/morphology/unitex-candidates.jsonl").read_text(encoding="utf-8")
+
+
+def test_morphology_skill_has_expected_triggers():
+    text = (ROOT / "skills/ivkova-slava-morfologija/SKILL.md").read_text(encoding="utf-8")
+
+    for trigger in ["morfologija", "padež", "rod", "broj", "lice", "vreme", "Unitex", "flektivni"]:
+        assert trigger in text
 
 
 def test_encoding_guidance_is_documented():

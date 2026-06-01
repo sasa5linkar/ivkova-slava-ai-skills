@@ -1,0 +1,25 @@
+{
+  "ambiguous_tokens": 33744,
+  "candidate_entries": 23268,
+  "candidate_surfaces": 8243,
+  "review_needed_tokens": 29505,
+  "selection_methods": {
+    "accepted": 9608,
+    "eltec_fallback_missing": 300,
+    "eltec_fallback_unknown": 4227,
+    "eltec_lemma_pos_match": 3412,
+    "eltec_multi_match_needs_review": 7191,
+    "unitex_ambiguous_needs_review": 17787
+  },
+  "source_layers": [
+    "ELTeC Level2 lemma/POS",
+    "Unitex Serbian dictionaries",
+    "Codex selection heuristic"
+  ],
+  "tokens_with_candidates": 37998,
+  "unitex_run": {
+    "morphology_annotations": "outputs/unitex-runs/ivkova-slava-full-cyrl/input_snt/morphology_annotations.json"
+  },
+  "unknown_tokens": 4227,
+  "word_tokens": 42525
+}

@@ -13,6 +13,7 @@ Level2 already contains tokenization, sentences, POS tags, lemmas and NER-like `
 - `scripts/` build scripts for reader, linguistic, NEL and geo layers.
 - `data/reader/` Markdown and JSONL reader segments.
 - `data/linguistic/` tokens, sentences and entity mentions.
+- `data/morphology/` Unitex morphology candidates and selected readings aligned to tokens.
 - `data/nel/` local entity registry and optional Wikidata suggestions.
 - `data/nel/entity-segments.json` lookup from canonical entity IDs to segment IDs.
 - `data/geo/` map points, location review table and literary spaces.
@@ -30,8 +31,14 @@ python scripts\build_l2_pack.py
 python scripts\build_nel_registry.py
 python scripts\build_geo_index.py
 python scripts\build_sentiment_scores.py
+python scripts\build_unitex_morphology.py run
 python -m pytest
 ```
+
+`scripts\build_unitex_morphology.py run` requires the local Unitex setup in
+`C:\Users\sasa5\OneDrive\Documents\Unitex`. For demos, use the committed
+`data/morphology/` files; do not rerun Unitex live unless the user explicitly
+asks for regeneration.
 
 ## Encoding Note
 

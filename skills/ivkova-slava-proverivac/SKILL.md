@@ -1,6 +1,6 @@
 ---
 name: ivkova-slava-proverivac
-description: Verification skill for Ivkova slava answers. Use when asked to check claims, citations, segment IDs, POS/lemma statistics, NER/NEL links, map claims, unsupported interpretations, or hallucinations against the prepared ELTeC Level2 data pack.
+description: Verification skill for Ivkova slava answers. Use when asked to check claims, citations, segment IDs, POS/lemma statistics, morphology, Unitex readings, NER/NEL links, map claims, unsupported interpretations, or hallucinations against the prepared ELTeC Level2 data pack.
 ---
 
 # Ivkova Slava Proverivac
@@ -10,8 +10,9 @@ description: Verification skill for Ivkova slava answers. Use when asked to chec
 1. Identify each claim in the answer.
 2. Check text claims in `data/reader/segments.cyr.jsonl`.
 3. Check linguistic claims in `data/linguistic/` and `data/stats/`.
-4. Check entity claims in `data/nel/entity-registry.json`.
-5. Check map claims in `data/geo/locations-review.tsv`.
+4. Check morphology claims in `data/morphology/token-morphology.jsonl`.
+5. Check entity claims in `data/nel/entity-registry.json`.
+6. Check map claims in `data/geo/locations-review.tsv`.
 
 ## Labels
 
@@ -26,3 +27,5 @@ description: Verification skill for Ivkova slava answers. Use when asked to chec
 - Cite the file and segment/sentence/entity ID used for checking.
 - Do not fix the answer silently; explain what should change.
 - Treat PowerShell mojibake as a display artifact unless UTF-8 file inspection shows replacement characters.
+- For morphology, distinguish ELTeC lemma/POS evidence, Unitex candidates, and the selected reading.
+- Mark morphology as `needs_review` when `token-morphology.jsonl` has `needs_review=true` or `selected.source=eltec_fallback`.

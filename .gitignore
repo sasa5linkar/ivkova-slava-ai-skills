@@ -2,5 +2,8 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .pytest_tmp/
+.pytest_scan/
+outputs/unitex-runs/
+outputs/unitex-morphology-review/
 .venv/
 venv/

@@ -11,6 +11,7 @@ This repository turns the ELTeC Level2 TEI edition of Stevan Sremac's `Ivkova sl
 5. `data/nel/entity-segments.json` for "find all segments where entity X appears".
 6. `data/geo/locations-review.tsv` and `data/geo/map-points.json` for map tasks.
 7. `data/sentiment/srbsentiwordnet_a7.csv` for SerbianSentiWordNET A7 synset sentiment scores.
+8. `data/morphology/token-morphology.jsonl` and `data/morphology/unitex-candidates.jsonl` for Unitex morphology.
 
 ## Grounding Rules
 
@@ -23,6 +24,8 @@ This repository turns the ELTeC Level2 TEI edition of Stevan Sremac's `Ivkova sl
 - Do not rerun optional NEL during a live demo unless the user explicitly asks for it.
 - For character/entity segment lookup, use `entity-segments.json`; do not approximate with wildcard text search unless explicitly requested.
 - Treat `data/sentiment/srbsentiwordnet_a7.csv` as an external sentiment lexicon, not as textual evidence from `Ivkova slava`.
+- Treat Unitex morphology as a candidate layer. Use `selected` for the current best reading, but report `selection_method` when `needs_review=true`.
+- Do not rerun Unitex morphology during a live demo unless the user explicitly asks for regeneration.
 
 ## Serbian Text And PowerShell
 
@@ -41,6 +44,7 @@ python scripts\build_l2_pack.py
 python scripts\build_nel_registry.py
 python scripts\build_geo_index.py
 python scripts\build_sentiment_scores.py
+python scripts\build_unitex_morphology.py run
 python -m pytest
 ```
 
@@ -64,3 +68,13 @@ python scripts\run_sr_nel_all.py --limit 5
 ```
 
 This optional command requires the `te-sla/sr_nel_all` spaCy model to be installed in the local environment.
+
+Unitex morphology:
+
+```powershell
+python scripts\build_unitex_morphology.py run
+python scripts\build_unitex_morphology.py review-batches
+python scripts\build_unitex_morphology.py apply --require-complete
+```
+
+The `run` command requires the local Unitex setup under `C:\Users\sasa5\OneDrive\Documents\Unitex`. Use `apply --require-complete` to rebuild tracked `data/morphology/` outputs from an existing `morphology_annotations.json`.

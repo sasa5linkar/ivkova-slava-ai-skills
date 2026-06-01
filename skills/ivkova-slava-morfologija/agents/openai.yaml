@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ivkova Slava Morfologija"
+  short_description: "Unitex morphology for Ivkova slava"
+  default_prompt: "Use this skill to inspect Unitex morphology, cases, gender, number, person and tense in Ivkova slava."
