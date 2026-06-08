@@ -13,7 +13,7 @@ Level2 already contains tokenization, sentences, POS tags, lemmas and NER-like `
 - `scripts/` build scripts for reader, linguistic, NEL and geo layers.
 - `data/reader/` Markdown and JSONL reader segments.
 - `data/linguistic/` tokens, sentences and entity mentions.
-- `data/morphology/` Unitex morphology candidates and selected readings aligned to tokens.
+- `data/morphology/` Unitex morphology candidates, reviewed selected readings, and audit decisions aligned to tokens.
 - `data/nel/` local entity registry and optional Wikidata suggestions.
 - `data/nel/entity-segments.json` lookup from canonical entity IDs to segment IDs.
 - `data/geo/` map points, location review table and literary spaces.

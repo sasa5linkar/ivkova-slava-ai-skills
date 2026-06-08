@@ -20,7 +20,7 @@ The Level2 source already contains `pos` and `lemma` attributes. Do not rerun le
 
 - Use `data/morphology/token-morphology.jsonl` for cases, gender, number, person, tense, inflection and ambiguous readings.
 - Use `data/morphology/unitex-candidates.jsonl` when comparing all Unitex candidates for a surface form.
-- Report `selection_method` when a form is ambiguous, unknown, or backed by `eltec_fallback`.
+- Report `selection_method`, `confidence`, and `review_reason` when a form is ambiguous, unknown, low confidence, or backed by `eltec_fallback`.
 - Do not rerun Unitex during a live demo unless the user explicitly asks for regeneration.
 
 ## Serbian Text Handling

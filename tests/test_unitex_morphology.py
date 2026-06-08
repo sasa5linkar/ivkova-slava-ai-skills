@@ -229,6 +229,179 @@ def test_write_morphology_outputs_creates_summary_and_jsonl(tmp_path):
     assert summary["review_needed_tokens"] == 1
 
 
+def test_apply_review_decisions_marks_reviewed_and_updates_summary(tmp_path):
+    rows = [
+        {
+            "token_id": "w_1",
+            "form": "иде",
+            "eltec_lemma": "ићи",
+            "eltec_pos": "VERB",
+            "candidates": [
+                {
+                    "surface": "иде",
+                    "lemma": "ићи",
+                    "category": "V",
+                    "features": ["P3s"],
+                    "code": "V+P3s",
+                    "source": "dlf",
+                    "raw": "иде,ићи.V+P3s",
+                },
+                {
+                    "surface": "иде",
+                    "lemma": "ид",
+                    "category": "N",
+                    "features": ["fs2v"],
+                    "code": "N+fs2v",
+                    "source": "dlf",
+                    "raw": "иде,ид.N+fs2v",
+                },
+            ],
+            "selected": {},
+            "selection_method": "unitex_ambiguous_needs_review",
+            "confidence": "low",
+            "needs_review": True,
+            "is_unknown": False,
+            "is_ambiguous": True,
+            "has_compound": False,
+        },
+        {
+            "token_id": "w_2",
+            "form": "чудноречје",
+            "eltec_lemma": "чудноречје",
+            "eltec_pos": "NOUN",
+            "candidates": [],
+            "selected": {
+                "surface": "чудноречје",
+                "lemma": "чудноречје",
+                "category": "NOUN",
+                "features": [],
+                "code": "",
+                "source": "eltec_fallback",
+                "raw": "",
+            },
+            "selection_method": "eltec_fallback_unknown",
+            "confidence": "low",
+            "needs_review": True,
+            "is_unknown": True,
+            "is_ambiguous": False,
+            "has_compound": False,
+        },
+    ]
+    decisions = [
+        {
+            "token_id": "w_1",
+            "action": "disambiguated",
+            "selected_index": 0,
+            "reason": "Verb reading matches local predicate context.",
+        },
+        {
+            "token_id": "w_2",
+            "action": "reviewed_fallback",
+            "selected": rows[1]["selected"],
+            "reason": "No Unitex candidate; preserve transparent ELTeC fallback.",
+        },
+    ]
+
+    reviewed, audit = build_unitex_morphology.apply_review_decisions(rows, decisions)
+
+    assert [row["needs_review"] for row in reviewed] == [False, False]
+    assert reviewed[0]["selected"]["lemma"] == "ићи"
+    assert reviewed[0]["selection_method"] == "review_disambiguated"
+    assert reviewed[1]["selection_method"] == "reviewed_fallback"
+    assert reviewed[1]["review_reason"].startswith("No Unitex candidate")
+    assert [item["action"] for item in audit] == ["disambiguated", "reviewed_fallback"]
+
+
+def test_generate_review_decisions_covers_every_token_with_reason():
+    rows = [
+        {
+            "token_id": "w_1",
+            "form": "Ивко",
+            "eltec_lemma": "Ивко",
+            "eltec_pos": "PROPN",
+            "candidates": [
+                {
+                    "surface": "Ивко",
+                    "lemma": "Ивко",
+                    "category": "N",
+                    "features": ["ms1v"],
+                    "code": "N+ms1v",
+                    "source": "dlf",
+                    "raw": "Ивко,Ивко.N+ms1v",
+                }
+            ],
+            "selected": {},
+            "selection_method": "accepted",
+            "confidence": "high",
+            "needs_review": False,
+            "is_unknown": False,
+            "is_ambiguous": False,
+        },
+        {
+            "token_id": "w_2",
+            "form": "иде",
+            "eltec_lemma": "ићи",
+            "eltec_pos": "VERB",
+            "candidates": [
+                {
+                    "surface": "иде",
+                    "lemma": "ићи",
+                    "category": "V",
+                    "features": ["P3s"],
+                    "code": "V+P3s",
+                    "source": "dlf",
+                    "raw": "иде,ићи.V+P3s",
+                },
+                {
+                    "surface": "иде",
+                    "lemma": "ид",
+                    "category": "N",
+                    "features": ["fs2v"],
+                    "code": "N+fs2v",
+                    "source": "dlf",
+                    "raw": "иде,ид.N+fs2v",
+                },
+            ],
+            "selected": {},
+            "selection_method": "unitex_ambiguous_needs_review",
+            "confidence": "low",
+            "needs_review": True,
+            "is_unknown": False,
+            "is_ambiguous": True,
+        },
+        {
+            "token_id": "w_3",
+            "form": "чудноречје",
+            "eltec_lemma": "чудноречје",
+            "eltec_pos": "NOUN",
+            "candidates": [],
+            "selected": {
+                "surface": "чудноречје",
+                "lemma": "чудноречје",
+                "category": "NOUN",
+                "features": [],
+                "code": "",
+                "source": "eltec_fallback",
+                "raw": "",
+            },
+            "selection_method": "eltec_fallback_unknown",
+            "confidence": "low",
+            "needs_review": True,
+            "is_unknown": True,
+            "is_ambiguous": False,
+        },
+    ]
+
+    decisions = build_unitex_morphology.generate_review_decisions(rows)
+
+    assert [decision["token_id"] for decision in decisions] == ["w_1", "w_2", "w_3"]
+    assert decisions[0]["action"] == "accepted"
+    assert decisions[1]["selected_index"] == 0
+    assert decisions[1]["action"] == "disambiguated"
+    assert decisions[2]["action"] == "reviewed_fallback"
+    assert all(decision["reason"] for decision in decisions)
+
+
 @pytest.mark.skipif(not build_unitex_morphology.unitex_smoke_enabled(), reason="set IVKOVA_RUN_UNITEX=1")
 def test_unitex_smoke_runner_can_analyze_cyrillic_sentence(tmp_path):
     result = build_unitex_morphology.run_unitex_runner(

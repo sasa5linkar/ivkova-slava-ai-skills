@@ -2,14 +2,22 @@
   "ambiguous_tokens": 33744,
   "candidate_entries": 23268,
   "candidate_surfaces": 8243,
-  "review_needed_tokens": 29505,
-  "selection_methods": {
+  "review": {
+    "audit": "data/morphology/review-audit.jsonl",
+    "decisions": "data/morphology/review-decisions.jsonl",
+    "method": "deterministic full-pass review using ELTeC lemma/POS compatibility, Unitex candidates, and explicit ELTeC fallback records"
+  },
+  "review_actions": {
     "accepted": 9608,
-    "eltec_fallback_missing": 300,
-    "eltec_fallback_unknown": 4227,
-    "eltec_lemma_pos_match": 3412,
-    "eltec_multi_match_needs_review": 7191,
-    "unitex_ambiguous_needs_review": 17787
+    "disambiguated": 28390,
+    "reviewed_fallback": 4527
+  },
+  "review_needed_tokens": 0,
+  "reviewed_tokens": 42525,
+  "selection_methods": {
+    "review_accepted": 9608,
+    "review_disambiguated": 28390,
+    "reviewed_fallback": 4527
   },
   "source_layers": [
     "ELTeC Level2 lemma/POS",

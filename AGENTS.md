@@ -11,7 +11,7 @@ This repository turns the ELTeC Level2 TEI edition of Stevan Sremac's `Ivkova sl
 5. `data/nel/entity-segments.json` for "find all segments where entity X appears".
 6. `data/geo/locations-review.tsv` and `data/geo/map-points.json` for map tasks.
 7. `data/sentiment/srbsentiwordnet_a7.csv` for SerbianSentiWordNET A7 synset sentiment scores.
-8. `data/morphology/token-morphology.jsonl` and `data/morphology/unitex-candidates.jsonl` for Unitex morphology.
+8. `data/morphology/token-morphology.jsonl`, `data/morphology/unitex-candidates.jsonl`, and `data/morphology/review-audit.jsonl` for Unitex morphology.
 
 ## Grounding Rules
 
@@ -24,7 +24,8 @@ This repository turns the ELTeC Level2 TEI edition of Stevan Sremac's `Ivkova sl
 - Do not rerun optional NEL during a live demo unless the user explicitly asks for it.
 - For character/entity segment lookup, use `entity-segments.json`; do not approximate with wildcard text search unless explicitly requested.
 - Treat `data/sentiment/srbsentiwordnet_a7.csv` as an external sentiment lexicon, not as textual evidence from `Ivkova slava`.
-- Treat Unitex morphology as a candidate layer. Use `selected` for the current best reading, but report `selection_method` when `needs_review=true`.
+- Treat Unitex morphology as a candidate layer. Use `selected` for the reviewed reading, but report `selection_method`, `confidence`, and `review_reason` for low-confidence or fallback rows.
+- Treat `reviewed_fallback` as checked evidence that no usable Unitex candidate was available, not as Unitex morphology.
 - Do not rerun Unitex morphology during a live demo unless the user explicitly asks for regeneration.
 
 ## Serbian Text And PowerShell

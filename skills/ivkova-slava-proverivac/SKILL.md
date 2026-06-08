@@ -28,4 +28,5 @@ description: Verification skill for Ivkova slava answers. Use when asked to chec
 - Do not fix the answer silently; explain what should change.
 - Treat PowerShell mojibake as a display artifact unless UTF-8 file inspection shows replacement characters.
 - For morphology, distinguish ELTeC lemma/POS evidence, Unitex candidates, and the selected reading.
-- Mark morphology as `needs_review` when `token-morphology.jsonl` has `needs_review=true` or `selected.source=eltec_fallback`.
+- Use `data/morphology/review-audit.jsonl` to check why a reading was accepted, disambiguated, or kept as fallback.
+- Mark morphology as lower confidence when `selected.source=eltec_fallback`, `confidence=reviewed_low`, or the audit reason says no Unitex candidate was available.

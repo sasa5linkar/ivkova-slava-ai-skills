@@ -22,6 +22,8 @@ def test_generated_core_files_exist():
         "data/morphology/token-morphology.jsonl",
         "data/morphology/unitex-candidates.jsonl",
         "data/morphology/morphology-summary.json",
+        "data/morphology/review-decisions.jsonl",
+        "data/morphology/review-audit.jsonl",
         "data/nel/entity-registry.json",
         "data/nel/entity-segments.json",
         "data/geo/locations-review.tsv",
@@ -90,10 +92,15 @@ def test_morphology_pack_is_complete_and_utf8_clean():
 
     assert len(token_rows) == len(word_tokens)
     assert summary["word_tokens"] == len(word_tokens)
+    assert summary["review_needed_tokens"] == 0
+    assert summary["reviewed_tokens"] == len(word_tokens)
     assert all(row["token_id"].startswith("w_") for row in token_rows[:100])
     assert all(row["segment_id"].startswith("SRP18950_") for row in token_rows[:100])
+    assert all(row["reviewed"] is True for row in token_rows[:100])
     assert "\ufffd" not in (ROOT / "data/morphology/token-morphology.jsonl").read_text(encoding="utf-8")
     assert "\ufffd" not in (ROOT / "data/morphology/unitex-candidates.jsonl").read_text(encoding="utf-8")
+    assert "\ufffd" not in (ROOT / "data/morphology/review-decisions.jsonl").read_text(encoding="utf-8")
+    assert "\ufffd" not in (ROOT / "data/morphology/review-audit.jsonl").read_text(encoding="utf-8")
 
 
 def test_morphology_skill_has_expected_triggers():

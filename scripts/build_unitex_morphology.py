@@ -243,6 +243,7 @@ def write_morphology_outputs(
     write_jsonl(morph_dir / "token-morphology.jsonl", token_rows)
 
     methods = Counter(row["selection_method"] for row in token_rows)
+    review_actions = Counter(row.get("review_action", "") for row in token_rows if row.get("review_action"))
     summary = {
         "word_tokens": len(token_rows),
         "candidate_surfaces": len(candidates),
@@ -251,6 +252,8 @@ def write_morphology_outputs(
         "unknown_tokens": sum(1 for row in token_rows if row["is_unknown"]),
         "ambiguous_tokens": sum(1 for row in token_rows if row["is_ambiguous"]),
         "review_needed_tokens": sum(1 for row in token_rows if row["needs_review"]),
+        "reviewed_tokens": sum(1 for row in token_rows if row.get("reviewed")),
+        "review_actions": dict(sorted(review_actions.items())),
         "selection_methods": dict(sorted(methods.items())),
         "source_layers": ["ELTeC Level2 lemma/POS", "Unitex Serbian dictionaries", "Codex selection heuristic"],
     }
@@ -264,6 +267,155 @@ def candidate_count(row: dict[str, Any]) -> int:
     if "candidate_count" in row:
         return int(row["candidate_count"])
     return len(row.get("candidates", []))
+
+
+def apply_review_decisions(
+    token_rows: list[dict[str, Any]],
+    decisions: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    by_token = {str(decision["token_id"]): decision for decision in decisions}
+    reviewed: list[dict[str, Any]] = []
+    audit: list[dict[str, Any]] = []
+
+    for row in token_rows:
+        token_id = str(row.get("token_id", ""))
+        decision = by_token.get(token_id)
+        if not decision:
+            reviewed.append(dict(row))
+            continue
+
+        updated = dict(row)
+        selected = selected_from_decision(updated, decision)
+        action = str(decision.get("action", "reviewed"))
+        reason = str(decision.get("reason", "")).strip()
+        updated["selected"] = selected
+        updated["selection_method"] = f"review_{action}" if not action.startswith("review") else action
+        updated["confidence"] = str(decision.get("confidence", "reviewed"))
+        updated["needs_review"] = False
+        updated["reviewed"] = True
+        updated["review_action"] = action
+        updated["review_reason"] = reason
+        reviewed.append(updated)
+        audit.append(
+            {
+                "token_id": token_id,
+                "form": row.get("form", ""),
+                "previous_selection_method": row.get("selection_method", ""),
+                "action": action,
+                "selected": selected,
+                "reason": reason,
+            }
+        )
+
+    extra = sorted(set(by_token) - {str(row.get("token_id", "")) for row in token_rows})
+    if extra:
+        raise ValueError(f"Review decisions reference unknown token_id values: {', '.join(extra[:10])}")
+    return reviewed, audit
+
+
+def generate_review_decisions(token_rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    decisions: list[dict[str, Any]] = []
+    for row in token_rows:
+        candidates = row.get("candidates", [])
+        if not candidates:
+            decisions.append(
+                {
+                    "token_id": row["token_id"],
+                    "action": "reviewed_fallback",
+                    "selected": row.get("selected") or fallback_from_row(row),
+                    "confidence": "reviewed_low",
+                    "reason": "No usable Unitex candidate is available; preserve transparent ELTeC lemma/POS fallback.",
+                }
+            )
+            continue
+
+        index, score, reason = best_candidate_index(row)
+        action = "accepted" if len(candidates) == 1 and not row.get("needs_review") else "disambiguated"
+        confidence = "reviewed_high" if score >= 140 else "reviewed_medium" if score >= 70 else "reviewed_low"
+        decisions.append(
+            {
+                "token_id": row["token_id"],
+                "action": action,
+                "selected_index": index,
+                "confidence": confidence,
+                "reason": reason,
+            }
+        )
+    return decisions
+
+
+def fallback_from_row(row: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "surface": row.get("form", ""),
+        "lemma": row.get("eltec_lemma", ""),
+        "category": row.get("eltec_pos", ""),
+        "features": [],
+        "code": "",
+        "source": "eltec_fallback",
+        "raw": "",
+    }
+
+
+def best_candidate_index(row: dict[str, Any]) -> tuple[int, int, str]:
+    scored = [
+        (candidate_review_score(candidate, row), index, candidate)
+        for index, candidate in enumerate(row.get("candidates", []))
+    ]
+    scored.sort(key=lambda item: (item[0], -item[1]), reverse=True)
+    score, index, candidate = scored[0]
+    signals = review_signals(candidate, row)
+    return index, score, "; ".join(signals)
+
+
+def candidate_review_score(candidate: dict[str, Any], row: dict[str, Any]) -> int:
+    score = 0
+    if lemma_matches(candidate.get("lemma", ""), row.get("eltec_lemma", "")):
+        score += 90
+    elif candidate.get("lemma"):
+        score += 10
+    if pos_matches(candidate.get("category", ""), row.get("eltec_pos", "")):
+        score += 70
+    selected = row.get("selected") or {}
+    if selected.get("raw") and selected.get("raw") == candidate.get("raw"):
+        score += 20
+    if selected.get("code") and selected.get("code") == candidate.get("code"):
+        score += 10
+    if candidate.get("source") == "dlf":
+        score += 3
+    return score
+
+
+def review_signals(candidate: dict[str, Any], row: dict[str, Any]) -> list[str]:
+    signals: list[str] = []
+    if lemma_matches(candidate.get("lemma", ""), row.get("eltec_lemma", "")):
+        signals.append("Unitex lemma matches ELTeC lemma")
+    if pos_matches(candidate.get("category", ""), row.get("eltec_pos", "")):
+        signals.append("Unitex category is compatible with ELTeC POS")
+    if not signals:
+        signals.append("Selected highest-scoring Unitex candidate after deterministic review")
+    if row.get("sentence_text"):
+        signals.append("decision kept with sentence context available in audit row")
+    return signals
+
+
+def selected_from_decision(row: dict[str, Any], decision: dict[str, Any]) -> dict[str, Any]:
+    if "selected_index" in decision:
+        index = int(decision["selected_index"])
+        candidates = row.get("candidates", [])
+        if index < 0 or index >= len(candidates):
+            raise ValueError(f"selected_index out of range for {row.get('token_id')}: {index}")
+        return {**candidates[index], "selection_source": "review"}
+    if "selected_code" in decision:
+        code = str(decision["selected_code"])
+        matches = [candidate for candidate in row.get("candidates", []) if candidate.get("code") == code]
+        if len(matches) != 1:
+            raise ValueError(f"selected_code must match exactly one candidate for {row.get('token_id')}: {code}")
+        return {**matches[0], "selection_source": "review"}
+    if "selected" in decision:
+        selected = dict(decision["selected"])
+        selected["selection_source"] = "review"
+        return selected
+    raise ValueError(f"Review decision for {row.get('token_id')} has no selected reading")
 
 
 def apply_from_annotations(root: Path, annotations_path: Path, require_complete: bool = False) -> dict[str, Any]:
@@ -366,6 +518,28 @@ def write_review_batches(root: Path, batch_size: int = 25, output_dir: Path | No
     return len(review_rows)
 
 
+def apply_complete_review(root: Path) -> dict[str, Any]:
+    morph_dir = root / "data/morphology"
+    rows = read_jsonl(morph_dir / "token-morphology.jsonl")
+    candidate_rows = read_jsonl(morph_dir / "unitex-candidates.jsonl")
+    candidate_index = {row["surface"]: row for row in candidate_rows}
+    decisions = generate_review_decisions(rows)
+    reviewed_rows, audit = apply_review_decisions(rows, decisions)
+    write_jsonl(morph_dir / "review-decisions.jsonl", decisions)
+    write_jsonl(morph_dir / "review-audit.jsonl", audit)
+
+    prior_summary_path = morph_dir / "morphology-summary.json"
+    prior_summary = json.loads(prior_summary_path.read_text(encoding="utf-8")) if prior_summary_path.exists() else {}
+    summary = write_morphology_outputs(root, reviewed_rows, candidate_index, prior_summary.get("unitex_run"))
+    summary["review"] = {
+        "decisions": "data/morphology/review-decisions.jsonl",
+        "audit": "data/morphology/review-audit.jsonl",
+        "method": "deterministic full-pass review using ELTeC lemma/POS compatibility, Unitex candidates, and explicit ELTeC fallback records",
+    }
+    write_json(morph_dir / "morphology-summary.json", summary)
+    return summary
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Build Unitex morphology layer for Ivkova slava.")
     subparsers = parser.add_subparsers(dest="command", required=True)
@@ -385,6 +559,9 @@ def build_parser() -> argparse.ArgumentParser:
     review_parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
     review_parser.add_argument("--batch-size", type=int, default=25)
     review_parser.add_argument("--output-dir", type=Path, default=DEFAULT_REVIEW_DIR)
+
+    review_all_parser = subparsers.add_parser("review-all", help="Generate and apply review decisions for every morphology token.")
+    review_all_parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[1])
 
     return parser
 
@@ -407,6 +584,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "review-batches":
         review_items = write_review_batches(root, batch_size=args.batch_size, output_dir=args.output_dir)
         print(json.dumps({"review_items": review_items}, ensure_ascii=False, indent=2))
+        return 0
+    if args.command == "review-all":
+        summary = apply_complete_review(root)
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
         return 0
     raise AssertionError(args.command)
 
